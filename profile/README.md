@@ -25,7 +25,7 @@ DELOS streams games from your PC (built and tested with [Vibepollo](https://gith
 | 🤖 | **[DELOS for Android](https://github.com/DELOS-STREAM/DELOS-android)** | Released: [![Latest release](https://img.shields.io/github/v/release/DELOS-STREAM/DELOS-android?display_name=tag&sort=semver&color=4fd2ee&labelColor=151b2b&label=release)](https://github.com/DELOS-STREAM/DELOS-android/releases/latest) Android 10 or newer, made for gaming handhelds |
 | 🍎 | **[DELOS for Apple](https://github.com/DELOS-STREAM/DELOS-apple)** | In development: iPhone, iPad, Apple TV and Mac |
 | 🐧 | **[DELOS for Linux](https://github.com/DELOS-STREAM/DELOS-linux)** | In development: Steam Deck and Linux desktops, maintained by [@waspsoton](https://github.com/waspsoton) |
-| 🔌 | **[Delos-common-c](https://github.com/DELOS-STREAM/Delos-common-c)** | The streaming core shared by the apps, a fork of moonlight-common-c |
+| 🔌 | **[DELOS-common-c](https://github.com/DELOS-STREAM/DELOS-common-c)** | The streaming core shared by the apps, a fork of moonlight-common-c |
 
 ## 🎮 Highlights
 
