@@ -32,7 +32,7 @@ DELOS streams games from your PC (built and tested with [Vibepollo](https://gith
 | | Feature | What you get |
 |---|---|---|
 | 🎮 | **PlayStation Remote Play** | Your PS5 next to your PCs: pair once with the console's PIN, then play in the same stream screen |
-| 💎 | **DELOS Pearl** | A neural upscaler built on igv's open FSRCNNX network: sharper, more faithful detail from a lower-resolution stream |
+| 💎 | **DELOS Pearl (beta)** | A neural upscaler built on igv's open FSRCNNX network: sharper, more faithful detail from a lower-resolution stream |
 | 🌊 | **DELOS Tide (beta)** | Frame generation for streamed video: generated frames between the game's pictures for smoother motion |
 | 📚 | **Library** | A console-like shelf for games, Desktop and programs, with covers, backgrounds and animated heroes |
 | 🕹️ | **Handheld feel** | Rumble presets for small motors, gyro with smoothing, DualSense haptics and adaptive triggers |
