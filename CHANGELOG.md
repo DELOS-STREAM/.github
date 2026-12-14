@@ -13,6 +13,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Android
 
 #### Added
+- **Device details:** After the device benchmark's result, a second page shows what DELOS found on your device: its name, system, processor, graphics chip and driver, screen and memory. Settings → About → Device details shows it again; include it when you report a problem.
 - **Neural model:** A Neural model setting, in Settings and on the stream menu's upscaler page, shows which neural network guides DELOS Pearl: Nacre, our own model trained by the DELOS team, in its pilot version 1.2.
 - **Kishi V3 Pro XL feels PS5 haptics:** On the Razer Kishi V3 Pro XL, a PS5 game's DualSense haptics now play as detailed vibration in both grips, with a deep rumble underneath, instead of plain rumble. Games on a PC through Vibepollo that use DualSense haptics play the same way. The Rumble feel choice is hidden for PlayStation streams while the XL is plugged in, because it does not apply.
 - **Razer Kishi V3 Pro / Pro XL vibrate in DELOS:** Plugged in by cable, these controllers now rumble in your games. Allow USB access once when Android asks. If the controller pauses after you change its own vibration strength, the rumble comes back when it wakes up. With Interface haptics on, the Kishi also answers in the menus with short clicks.
@@ -90,6 +91,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Linux
 
 #### Added
+- **Device details:** After the device benchmark's result, a second page shows what DELOS found on your device: its name, system, processor, graphics chip and driver, screen and memory. Settings → About → Device details shows it again; include it when you report a problem.
 - **Neural model:** A new Neural model setting, in Settings and on the stream menu's upscaler page, shows which neural network guides DELOS Pearl: Nacre, our own model trained by the DELOS team, in its pilot version 1.2.
 - **Remove letterboxing:** With Ambient mode on, DELOS can cut off the black bars a game draws inside its own picture, such as in film-style cutscenes, and fill that space with the ambient background instead, in HDR streams too (not verified on Linux hardware yet).
 - **Kishi V3 Pro XL feels DualSense haptics on Linux (not verified on Linux hardware yet):** On the Razer Kishi V3 Pro XL, a PS5 game's DualSense haptics now play as detailed vibration in both grips, with a deep rumble underneath, instead of plain rumble. Games on a PC through Vibepollo that use DualSense haptics play the same way. The Rumble feel choice is hidden for PlayStation streams while the XL is plugged in, because it does not apply.
