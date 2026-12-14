@@ -73,7 +73,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **PlayStation sound setting:** Sound on this device no longer shows on devices that cannot take a USB controller, where it did nothing.
 - **Controller after a game start:** When you cancel a start or come back from a stream and the game has moved in the row, the controller focus now lands on the screen instead of on nothing.
 - **Mouse clicks from a controller:** A click held in mouse emulation is let go when the controller disconnects or mouse emulation is turned off, instead of staying pressed on the PC.
-- **Total latency in the statistics:** The statistics now show the total latency plainly in every stream, including DELOS Tide's small delay, and the frame-time chart stays inside its box.
+- **Total latency in the statistics:** The statistics now show the total latency in every stream, measured the same way on every device and video format: half the ping, the PC's time and the time from a complete picture until DELOS hands it to the screen, including DELOS Tide's small delay. The frame-time chart stays inside its box.
 - **Sharpen only with DELOS Tide:** Turning the upscaler on or off in the stream menu while DELOS Tide is on now switches the sharpening at once.
 - **Resolution on 16:10 screens:** On a Steam Deck or a 16:10 tablet the video resolution starts at the screen's own HD size, and the PlayStation settings offer the console's sizes instead of showing them as unavailable.
 - **Quit confirmation:** Links that open a game without its title now show the name from the PC when available, or a generic confirmation.
@@ -177,7 +177,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **PlayStation sound setting:** Sound on this device no longer shows on devices that cannot take a USB controller, where it did nothing.
 - **Controller after a game start:** When you cancel a start or come back from a stream and the game has moved in the row, the controller focus now lands on the screen instead of on nothing.
 - **Mouse clicks from a controller:** A click held in mouse emulation is let go when the controller disconnects or mouse emulation is turned off, instead of staying pressed on the PC.
-- **Total latency in the statistics:** The statistics now show the total latency plainly in every stream, including DELOS Tide's small delay, and the frame-time chart stays inside its box.
+- **Total latency in the statistics:** The statistics now show the total latency in every stream, measured the same way on every device and video format: half the ping, the PC's time and the time from a complete picture until DELOS hands it to the screen, including DELOS Tide's small delay. The frame-time chart stays inside its box.
 - **Sharpen only with DELOS Tide:** Turning the upscaler on or off in the stream menu while DELOS Tide is on now switches the sharpening at once.
 - **DELOS Tide picture:** Characters the camera follows, the HUD and still objects no longer get dragged along with moving scenery. A 30 fps game that now and then misses a frame no longer makes the extra frames uneven.
 - **Resolution on 16:10 screens:** On a Steam Deck or a 16:10 tablet the video resolution starts at the screen's own HD size, and the PlayStation settings offer the console's sizes instead of showing them as unavailable.
