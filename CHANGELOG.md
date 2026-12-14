@@ -53,6 +53,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Fewer stream notices:** DELOS no longer shows the note that the gamepad type may change because of motion sensor emulation.
 
 #### Fixed
+- **Smoother DELOS Tide in PlayStation streams:** With DELOS Tide on, a PS5 game, especially one at 30 fps, no longer judders in HDR: every frame now gets its planned moment on the screen, also in PC streams with Lowest latency (not verified in a PS5 stream yet).
+- **No restart loop with the screen off:** Turning the screen off during a PlayStation stream no longer makes DELOS start and close the stream over and over in the background; the stream comes back once when the screen is on again.
+- **No benchmark during a stream:** The device benchmark never runs while a stream is on; it waits until the stream ends.
 - **HDR shortcut named right:** The stream menu's Send keys list now shows the HDR toggle as Win + Alt + B (HDR), which is what it sends, instead of ALT + B. ([#188](https://github.com/DELOS-STREAM/DELOS-android/issues/188))
 - **Glow of focused buttons:** A focused pill-shaped button, such as Create profile or a dialog's buttons, now glows along its whole shape instead of showing a round blob in its middle.
 - **Show hidden apps only where it helps:** The side menu no longer offers Show hidden apps on the start screen, where no games are shown. It appears once a PC's games are open and one of them is hidden.
@@ -146,6 +149,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Fewer stream notices:** DELOS no longer shows the note that the gamepad type may change because of motion sensor emulation.
 
 #### Fixed
+- **Smoother DELOS Tide:** With DELOS Tide on, a game at 30 fps no longer judders on a 90 or 120 Hz screen: every frame now waits for its planned moment on the screen (not verified in a stream on Linux hardware yet).
+- **No benchmark during a stream:** The device benchmark never runs while a stream is on; it waits until the stream ends.
+- **Smooth mouse wheel:** Scrolling with a mouse wheel now glides smoothly everywhere in DELOS and speeds up when you spin the wheel fast; on the home screen the wheel scrolls the row of games sideways. A touchpad keeps its own scrolling.
 - **PlayStation start without a black screen on Linux:** Starting a PS5 stream with HDR now goes straight from the PlayStation tab into the hyperspace tunnel, as on Android, instead of showing a black screen first.
 - **Total latency in PlayStation streams on Linux:** The statistics now show the Total latency of a PS5 stream instead of a dash.
 - **PSN sign-in in the Steam Deck's Game Mode:** Signing in to PSN to pair a PlayStation no longer ends on a black page. Sony's page now opens inside DELOS, and you can fill it in with the controller, the trackpads or the touch screen; the Steam keyboard comes up when you pick a text field. While Sony's page loads, DELOS shows its own loading screen on the PlayStation background instead of a blank page. Passkeys don't work there: choose Can't sign in with passkey to sign in with an e-mail or a QR code, or use your password. ([#37](https://github.com/DELOS-STREAM/DELOS-linux/issues/37))
