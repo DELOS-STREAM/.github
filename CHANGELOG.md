@@ -115,6 +115,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **One Linux package for SteamOS and most systems:** The standard package brings its own video and encryption libraries, so it runs on the Steam Deck and other systems without missing libraries.
 - **Linux frame pacing:** Choose how DELOS presents frames in SDR streams; Lowest latency stays the default, with Balanced, Balanced with FPS limit, Smoothest video and Fast V-Sync too. PC streams can also use Phase lock once frame timing is on in Vibepollo.
 - **HDR only on HDR screens on Linux:** DELOS offers HDR only when your screen can show it, so an SDR monitor no longer gets an HDR stream it cannot show.
+- **Edge blur:** Rows and lists that continue past the edge of a panel blur softly as they fade out. Choose Off, Soft or Strong in Settings → Appearance, also in the PlayStation settings.
+- **Smooth scrolling with a controller:** Holding the D-pad glides the game row and the Game info rows smoothly and eases them to a stop, and buttons in a row make room for the one you focus.
 - **Stream statistics on Linux:** The new statistics work on Linux too, with the Compact notch over the game, and a PyroWave stream shows its decoding time.
 - **DELOS Pearl and DELOS Tide on PyroWave:** PyroWave streams now get DELOS Pearl, Sharpen only and DELOS Tide like the other codecs, and you can turn them on and off live in the stream menu. With all of them off, PyroWave still shows its picture directly for the lowest delay.
 - **DELOS Tide beyond Snapdragon (not verified on such a device yet):** DELOS Tide now also works on devices with other graphics chips by working out the motion itself. If you have such a device, please tell us how it looks and runs.
