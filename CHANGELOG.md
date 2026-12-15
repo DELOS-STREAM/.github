@@ -91,6 +91,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Linux
 
+**The first public release of DELOS for Linux.** Everything below is new on Linux with this version: it streams from your PC and your PlayStation, with DELOS Pearl, DELOS Tide and the same interface as on Android, and installs on SteamOS and most other Linux systems.
+
 #### Added
 - **Device benchmark for DELOS Pearl and DELOS Tide:** On first start, DELOS tests your graphics chip for about half a minute under the same load as a real stream and shows, per stream size, whether DELOS Pearl, DELOS Tide and both together fit. Settings, the PlayStation and per-game settings and the stream menu then show a green dot (fits), a yellow one (on the edge: it runs, but some frames may drop) or a red one (too slow: greyed out and turned off). DELOS Tide is also greyed out when the screen is too slow for extra frames, such as 60 fps on a 90 Hz screen. The result can be switched to other frame rates with L1 / R1, and a red result says up to which frame rate it would fit. You can run the test again in Settings → Display, and Ignore benchmark limits lets you turn on a red option anyway (not recommended). Unavailable settings are now shown fully grey.
 - **DELOS installer for Linux:** Download one file and double-click it: it offers the package that fits your system, installs it and can add DELOS to Steam with its artwork for Game Mode. Run it again to update or remove DELOS.
@@ -146,8 +148,6 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Stream start:** The settings line in the tunnel now also says whether the stream is SDR or HDR.
 - **Screenshot button:** It now sits just above the last tile of the stream menu and steps aside when something else needs the space.
 - **Removing a PlayStation console:** Select Undo in the removal message to get your console back without pairing again.
-- **Tablet library layout:** On taller screens such as 4:3 tablets, the row of games now stays at the bottom of the screen and the game background grows to fill more of it, like on DELOS for Apple. ([#96](https://github.com/DELOS-STREAM/DELOS-android/issues/96), [#98](https://github.com/DELOS-STREAM/DELOS-android/issues/98))
-- **TV remote:** The tutorial shows a remote control icon when you use a TV remote.
 
 #### Removed
 - **Fewer stream notices:** DELOS no longer shows the note that the gamepad type may change because of motion sensor emulation.
