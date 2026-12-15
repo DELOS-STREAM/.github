@@ -91,7 +91,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Linux
 
-**The first public release of DELOS for Linux.** Everything below is new on Linux with this version: it streams from your PC and your PlayStation, with DELOS Pearl, DELOS Tide and the same interface as on Android, and installs on SteamOS and most other Linux systems.
+**The first public release of DELOS for Linux.** Everything below is new on Linux with this version: it streams from your PC and your PlayStation, with DELOS Pearl, DELOS Tide and the same interface as on Android, and installs on the Steam Deck (SteamOS) and most other Linux systems. DELOS for Linux was [@waspsoton](https://github.com/waspsoton)'s idea, and this version exists thanks to his work with us: thank you, Lee.
 
 #### Added
 - **Device benchmark for DELOS Pearl and DELOS Tide:** On first start, DELOS tests your graphics chip for about half a minute under the same load as a real stream and shows, per stream size, whether DELOS Pearl, DELOS Tide and both together fit. Settings, the PlayStation and per-game settings and the stream menu then show a green dot (fits), a yellow one (on the edge: it runs, but some frames may drop) or a red one (too slow: greyed out and turned off). DELOS Tide is also greyed out when the screen is too slow for extra frames, such as 60 fps on a 90 Hz screen. The result can be switched to other frame rates with L1 / R1, and a red result says up to which frame rate it would fit. You can run the test again in Settings → Display, and Ignore benchmark limits lets you turn on a red option anyway (not recommended). Unavailable settings are now shown fully grey.
