@@ -242,14 +242,20 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
   theme, HDR and length. Hide games you do not want to see and show them again from the side menu.
 - **Game info**: Press Down or swipe up on a cover for a page about the game with its story, ratings, screenshots, Steam
   trailers and similar games. Trailers start in the best quality and step down only when the connection cannot keep up.
-- **Screenshot and trailer viewer**: Screenshots and trailers open full-screen with a glass dock for playback, seeking
-  and volume. A swipe, L1 and R1, a trackpad swipe or the mouse wheel moves exactly one item.
+- **Screenshot and trailer viewer**: Screenshots and trailers open full-screen with a glass dock, and one trackpad swipe
+  moves exactly one picture. Trailers open with Play focused; Left and Right seek 5 seconds and show +5 s or −5 s.
 - **Artwork**: Choose a game's cover, wide cover, background and logo from SteamGridDB, animated ones too. Add your
   SteamGridDB key by scanning a QR code with your phone instead of typing it.
 - **Per-game settings**: App settings in a game's menu can change any stream setting for that game only, with Reset all
   and Undo.
 - **Settings**: Settings cover the stream, display, audio, controls and the look of the app, with help for every option
   and a search. Dark and light themes, eight palettes and eleven animated backgrounds set the look.
+- **Every screen fits your screen**: The start screen fits iPhones in landscape and Apple TV. Dialogs, settings help,
+  the PlayStation PIN, the device benchmark, the tutorial, search and Game info adapt to small screens.
+- **Smoother controller movement**: Rows glide with momentum and ease to a stop, and buttons make room around the one
+  you focus. The top bar no longer stretches.
+- **Edge blur**: Rows, lists, menus and dialogs blur softly as they fade at the edge; choose Off, Soft or Strong in Settings
+  → Appearance or in PlayStation settings. Apple TV, Low Power Mode and Reduce Motion use a plain fade instead.
 - **Aspect ratio and resolutions**: Pick the stream's shape first (your screen's own, 16:9, 16:10, 21:9, 32:9, 4:3 or
   3:2), and the resolution list shows sizes of that shape by their exact numbers. Frame rates up to 240 FPS appear on
   screens that reach them. Until you pick a resolution, iPad, Apple TV and Mac stream at 1080p and iPhone at a lighter 720p, in your screen's shape.
