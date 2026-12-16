@@ -103,6 +103,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **PlayStation sound setting:** Sound on this device no longer shows on devices that cannot take a USB controller, where it did nothing.
 - **HDR shortcut named right:** The stream menu's Send keys list now shows the HDR toggle as Win + Alt + B (HDR), which is what it sends, instead of ALT + B. ([#188](https://github.com/DELOS-STREAM/DELOS-android/issues/188))
 - **Texts for every system:** Help texts that DELOS also shows on Linux no longer talk about Android: the mouse pointer setting is now called Local mouse pointer, and the language, clock, background and version texts speak of the system.
+- **Select on Nvidia Shield TV:** The Select button of a controller on a Shield TV now reaches the game instead of opening the stream menu. (by [@atldirectlogic](https://github.com/atldirectlogic), [#293](https://github.com/DELOS-STREAM/DELOS-android/pull/293))
 - **Android emulator on a Mac:** DELOS no longer crashes after you choose a profile in the Android emulator on an Apple-silicon Mac. ([#290](https://github.com/DELOS-STREAM/DELOS-android/issues/290))
 - **Welcome screen asks for your input:** The welcome screen asks only for what your device has: the OK button of a TV remote, the controller's button, Return, or a tap on a touchscreen.
 - **Reports after DELOS stopped responding:** A problem report after DELOS froze now shows where it got stuck, so the freeze can be found and fixed. ([#185](https://github.com/DELOS-STREAM/DELOS-android/issues/185))
