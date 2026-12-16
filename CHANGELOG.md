@@ -314,16 +314,16 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
   vibration, with its own rhythm and pitch, and a deep rumble underneath it. PC games with DualSense haptics do the same
   when Vibepollo sends them. The controller vibration strength still applies; the rumble feel choices are hidden there, as
   they do not change this vibration.
-- **Touch, keyboard and mouse**: iPhone and iPad offer touch modes, on-screen game controls and Apple Pencil, and every
+- **Touch, keyboard and mouse**: iPhone and iPad offer touch modes, on-screen game controls and Apple Pencil (Apple Pencil not verified on a device yet), and every
   device has a full on-screen keyboard. A hardware keyboard, mouse and trackpad work in the app and in the stream.
 - **Volume dial**: On iPhone and iPad the volume buttons show a round glass dial with the level and the output, in the
   app and during a stream.
 - **Sound on this device**: On iPhone and iPad the game's sound stays on the device when a DualSense is plugged in by cable. Turn it
   off in Settings → Audio to hear the game on the controller.
 - **Mac app**: DELOS runs as a Mac app in a window or full screen, with its own language choice in Settings → About.
-- **Apple TV**: The Siri Remote and controllers drive the whole app with matching button hints, and the Top Shelf shows
+- **Apple TV (not verified on a device yet)**: The Siri Remote and controllers drive the whole app with matching button hints, and the Top Shelf shows
   your recent games to start them at once. The icon shows the island of DELOS at sunset.
-- **Picture in Picture and external displays**: On iPhone and iPad a stream can keep playing in Picture in Picture when
+- **Picture in Picture and external displays (not verified on a device yet)**: On iPhone and iPad a stream can keep playing in Picture in Picture when
   you leave DELOS, or move to an attached monitor or TV.
 - **Network help**: Test link measures your connection and recommends a bitrate, and a line under the status bar warns
   about mobile data or Wi-Fi drops.
