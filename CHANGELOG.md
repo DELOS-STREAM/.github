@@ -238,8 +238,6 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
   resolution. Leave DELOS for a few seconds and the same stream is still there when you come back.
 - **PlayStation voice chat and gyro aiming**: Your microphone can talk in the console's party chat, and gyro aiming adds
   the controller's turn to the right stick. A tap on Select clicks the touchpad and a hold presses Create.
-- **PlayStation 4 and PlayStation 5 settings**: Each console type has its own settings, from resolution and bitrate (up
-  to 100 Mbit/s unlocked) to sound and controls, and a PS4 only shows what it can stream.
 - **Profiles**: Each player gets a profile with an avatar, its own look, stream settings and default PC. Deleting one
   can be undone.
 - **Welcome film and tutorial**: A short film with an original soundtrack by [@Meitoncz](https://github.com/Meitoncz)
@@ -247,7 +245,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Library**: Your games show with covers, backgrounds, logos, play times and badges, and you can filter them by genre,
   theme, HDR and length. Hide games you do not want to see and show them again from the side menu.
 - **Game info**: Press Down or swipe up on a cover for a page about the game with its story, ratings, screenshots, Steam
-  trailers and similar games. Trailers start in the best quality and step down only when the connection cannot keep up.
+  trailers and similar games.
 - **Screenshot and trailer viewer**: Screenshots and trailers open full-screen with a glass dock, and one trackpad swipe
   moves exactly one picture. Trailers open with Play focused; Left and Right seek 5 seconds and show +5 s or −5 s.
 - **Artwork**: Choose a game's cover, wide cover, background and logo from SteamGridDB, animated ones too. Add your
@@ -264,7 +262,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
   → Appearance or in PlayStation settings. Apple TV, Low Power Mode and Reduce Motion use a plain fade instead.
 - **Aspect ratio and resolutions**: Pick the stream's shape first (your screen's own, 16:9, 16:10, 21:9, 32:9, 4:3 or
   3:2), and the resolution list shows sizes of that shape by their exact numbers. Frame rates up to 240 FPS appear on
-  screens that reach them. Until you pick a resolution, iPad, Apple TV and Mac stream at 1080p and iPhone at a lighter 720p, in your screen's shape.
+  screens that reach them.
 - **Camera cutout**: On an iPhone with a notch or the Dynamic Island, the Camera cutout setting under Display → Picture
   can keep the game beside the cutout, or draw it under the cutout with Whole screen. (requested on Discord)
 - **DELOS Pearl upscaler**: Our own upscaler, guided by Nacre 1.2, the pilot version of our own model trained by the
@@ -306,8 +304,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
   Start on Apple TV or a button combination you choose.
 - **Screenshots**: The stream menu's camera saves the game picture to Photos, or to Pictures/DELOS on a Mac.
 - **Controllers**: Controllers send their motion, touchpad and battery to the PC, with rumble feels you can pick and a
-  strength from 0 to 100 %; both halves of a Joy-Con pair rumble. A gamepad that is not a PlayStation controller stays an
-  Xbox pad on the PC unless you turn on Gyroscope on other gamepads. Rumble comes back by itself when a controller's
+  strength from 0 to 100 %; both halves of a Joy-Con pair rumble. Rumble comes back by itself when a controller's
   vibration fails for a moment, and on an iPad the rumble tests in Debug info play on your controller.
 - **Razer Kishi V3 Pro / Pro XL vibrate in DELOS**: Plugged in by cable, these controllers rumble in your games on a Mac
   and on an iPad with an M-series chip. On the iPad, turn on the DELOS driver once in Settings; DELOS shows you the way.
@@ -343,6 +340,28 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
   own clearly different feel: a short sharp tick when you move, a firm thunk when you select, a gentle low swell when you
   go back, a double buzz on an error and a rising sweep when you switch tabs.
 - **VoiceOver**: Buttons, settings and menus are read out with their names and values.
+
+#### Changed
+
+- **PlayStation 4 and PlayStation 5**: PlayStation settings first ask which console, and each keeps its own settings,
+  from resolution and bitrate (up to 100 Mbit/s unlocked, because a PS5 never sends more) to sound and controls; a PS4
+  only shows what it can stream.
+- **Sharper default resolution on big screens**: Until you pick a resolution, iPad, Apple TV and Mac stream at 1080p in
+  your screen's shape. iPhone keeps a lighter 720p size.
+- **Xbox and other gamepads stay Xbox pads**: A gamepad that is not a PlayStation controller does not send its gyroscope
+  by default, so the PC keeps its Xbox button prompts, sound and rumble. Turn on Gyroscope on other gamepads to use it.
+- **Game trailers**: Games show only their Steam trailers, which start in the best quality and step down only if your
+  connection cannot keep up.
+- **PlayStation frame pacing**: Phase lock is not offered for PlayStation streams, because a console cannot support it;
+  if you had it chosen, the stream uses Lowest latency.
+- **Removing a PlayStation console**: Select Undo in the removal message to get your console back without pairing again.
+
+#### Fixed
+
+- **Stream menu**: Keys and mouse buttons you hold when the stream menu opens are let go on the PC, so none stays stuck
+  down.
+- **PSN sign-in after pairing another account**: Pairing a PlayStation with a different PSN account signs the old account
+  out of PSN, so turning on internet play later never uses the old account.
 
 ## [1.6.3] - 2026-12-02
 _Low-latency audio for TV boxes, the SteamGridDB key from your phone, update checks every time you open DELOS and a fast diagnostic log._
