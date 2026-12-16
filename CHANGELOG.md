@@ -12,6 +12,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Android
 
+**A sharper, smoother DELOS that knows your device.** DELOS Pearl now runs on our own neural model, DELOS Tide adds frames more smoothly, and a short benchmark tells you which of them your device can handle. PlayStation streams work over the internet too, a new tutorial and short tips show you around, and every screen now fits phones, tablets, TVs and handhelds of any shape.
+
 #### Added
 - **Device benchmark for DELOS Pearl and DELOS Tide:** After the tutorial, DELOS tests your device's graphics chip for about half a minute under the same load as a real stream and shows, per stream size, whether DELOS Pearl, DELOS Tide and both together fit. Settings, the PlayStation and per-game settings and the stream menu then show a green dot (fits), a yellow one (on the edge: it runs, but some frames may drop) or a red one (too slow: greyed out and turned off). DELOS Tide is also greyed out when the screen is too slow for extra frames, such as 60 fps on a 90 Hz screen. The result can be switched to other frame rates with L1 / R1, and a red result says up to which frame rate it would fit. You can run the test again in Settings → Display, and Ignore benchmark limits lets you turn on a red option anyway (not recommended). On TVs, Pearl and Tide are hidden.
 - **DELOS Pearl upscaler:** The upscaler is now called DELOS Pearl, and its Pearl mode replaces the old modes. Guided by Nacre 1.2, the pilot version of our own model trained by the DELOS team, it keeps edges, text and surface texture sharp with little halo, and calms compression blocks, ringing and flicker. It works with every codec, including PyroWave, and can be switched live in the stream menu.
