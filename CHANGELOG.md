@@ -10,6 +10,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-16
+
 ### Android
 
 **A sharper, smoother DELOS that knows your device.** DELOS Pearl now runs on our own neural model, DELOS Tide adds frames more smoothly, and a short benchmark tells you which of them your device can handle. PlayStation streams work over the internet too, a new tutorial and short tips show you around, and every screen now fits phones, tablets, TVs and handhelds of any shape.
@@ -32,6 +34,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Sharpness per mode:** DELOS Pearl and Sharpen only now each remember their own Sharpness. In Sharpen only, the Neural model and Supersampling quality rows are hidden, because that mode does not use them.
 - **Razer Kishi V3 Pro / Pro XL vibrate in DELOS:** Plugged in by cable, these controllers now rumble in your games. Allow USB access once when Android asks. If the controller pauses after you change its own vibration strength, the rumble comes back when it wakes up. With Interface haptics on, the Kishi also answers in the menus with short clicks.
 - **Kishi V3 Pro XL feels PS5 haptics:** On the Razer Kishi V3 Pro XL, a PS5 game's DualSense haptics now play as detailed vibration in both grips, with a deep rumble underneath, instead of plain rumble. Games on a PC through Vibepollo that use DualSense haptics play the same way. The Rumble feel choice is hidden for PlayStation streams while the XL is plugged in, because it does not apply.
+- **W A S D on a keyboard:** W, A, S and D move the focus in DELOS like the arrow keys, except while you type in a field.
 
 #### Changed
 - **Stream statistics:** Full groups your readings around a frame-timing chart, and Compact is a slim notch at the top that keeps the key readings still and runs the rest past in a row you can swipe. Both stay visible in the stream menu where they fit and hide readings your stream cannot have.
@@ -101,6 +104,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **HDR shortcut named right:** The stream menu's Send keys list now shows the HDR toggle as Win + Alt + B (HDR), which is what it sends, instead of ALT + B. ([#188](https://github.com/DELOS-STREAM/DELOS-android/issues/188))
 - **Texts for every system:** Help texts that DELOS also shows on Linux no longer talk about Android: the mouse pointer setting is now called Local mouse pointer, and the language, clock, background and version texts speak of the system.
 - **Android emulator on a Mac:** DELOS no longer crashes after you choose a profile in the Android emulator on an Apple-silicon Mac. ([#290](https://github.com/DELOS-STREAM/DELOS-android/issues/290))
+- **Welcome screen asks for your input:** The welcome screen asks only for what your device has: the OK button of a TV remote, the controller's button, Return, or a tap on a touchscreen.
 - **Reports after DELOS stopped responding:** A problem report after DELOS froze now shows where it got stuck, so the freeze can be found and fixed. ([#185](https://github.com/DELOS-STREAM/DELOS-android/issues/185))
 - **Shorter diagnostic log for rumble:** Rumble no longer fills the diagnostic log, so the start of a stream stays in it.
 - **Clipboard errors:** When sending or getting the clipboard fails, the message no longer shows technical details that could include the copied text.
@@ -143,6 +147,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **DualSense haptics on Linux (not verified on Linux hardware yet):** A DualSense plugged in by cable plays a PC game's haptic effects on its own haptic motors when the PC sends them (Vibepollo), and the Haptic rumble feel turns ordinary rumble into haptic vibration, as on Android.
 - **Razer Kishi V3 Pro / Pro XL vibrate in DELOS on Linux (not verified on Linux hardware yet):** Plugged in by cable, these controllers now rumble in your games. The installer asks once to add the small device rule this needs. If the controller pauses after you change its own vibration strength, the rumble comes back when it wakes up.
 - **Kishi V3 Pro XL feels DualSense haptics on Linux (not verified on Linux hardware yet):** On the Razer Kishi V3 Pro XL, a PS5 game's DualSense haptics now play as detailed vibration in both grips, with a deep rumble underneath, instead of plain rumble. Games on a PC through Vibepollo that use DualSense haptics play the same way. The Rumble feel choice is hidden for PlayStation streams while the XL is plugged in, because it does not apply.
+- **W A S D on a keyboard:** W, A, S and D move the focus in DELOS like the arrow keys, except while you type in a field.
 
 #### Changed
 - **DELOS Pearl's network, Nacre 1.2:** Pearl is now guided by Nacre, our own model trained by the DELOS team, in its pilot version 1.2. It sharpens edges a little less than before, with less halo around them, and keeps the fine texture of surfaces, on small and big screens alike.
@@ -215,6 +220,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **HDR shortcut named right:** The stream menu's Send keys list now shows the HDR toggle as Win + Alt + B (HDR), which is what it sends, instead of ALT + B. ([#188](https://github.com/DELOS-STREAM/DELOS-android/issues/188))
 - **Texts for every system:** Help texts that DELOS also shows on Linux no longer talk about Android: the mouse pointer setting is now called Local mouse pointer, and the language, clock, background and version texts speak of the system.
 - **Debug info on Linux:** The first row now shows your Linux system and its release instead of Android, and Share diagnostic log says that it saves the log to your Downloads folder.
+- **No screen saver during a stream on Linux:** The screen no longer dims or locks while a stream runs. ([#41](https://github.com/DELOS-STREAM/DELOS-linux/issues/41))
+- **Welcome screen asks for your input:** The welcome screen asks only for what your device has: the controller's button, Return, a click, or a tap on a touchscreen.
 - **Shorter diagnostic log for rumble:** Rumble no longer fills the diagnostic log, so the start of a stream stays in it.
 - **Clipboard errors:** When sending or getting the clipboard fails, the message no longer shows technical details that could include the copied text. (Linux: by [@waspsoton](https://github.com/waspsoton), [#15](https://github.com/DELOS-STREAM/DELOS-linux/pull/15))
 
@@ -939,6 +946,7 @@ _Fork baseline: Moonlight 12.2 merge, Android 10 minimum, dead-code removal, Del
 #### Removed
 - **Dead-code removal**: SBS 3D, performance logging and other dead code.
 
+[1.7.0]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.6.3...v1.7.0
 [1.6.3]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.6.2...v1.6.3
 [1.6.2]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.6.1...v1.6.2
 [1.6.1]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.6.0...v1.6.1
