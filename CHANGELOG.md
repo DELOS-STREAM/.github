@@ -228,7 +228,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
   games with a controller, keyboard, mouse or touch. DELOS wakes a sleeping PC when it knows how.
 - **PlayStation Remote Play**: Pair a PS5 or PS4 on the PlayStation side of the start screen and stream it like a PC game,
   with the DualSense's motion, touchpad, rumble, adaptive triggers and light bar. Swipe or press L1 and R1 to switch sides.
-- **PlayStation internet play (not verified on a console yet)**: Turn on Play over the internet in the PlayStation
+- **PlayStation internet play**: Turn on Play over the internet in the PlayStation
   settings, or tick Also play over the internet when you pair a PS5, to play it from anywhere through PSN; both networks
   must allow a direct connection. You sign in to PSN once: the sign-in stays on your device, encrypted, until you choose
   Sign out of PSN. The start screen shows whether it is on. (based on work by [@Seth-0](https://github.com/Seth-0))
