@@ -10,7 +10,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ## [Unreleased]
 
-## [1.7.0] - 2026-12-16
+## [1.7.0] - 2026-12-17
+_The first public release for Linux and a TestFlight beta for Apple, DELOS Pearl guided by our own Nacre model, a smoother DELOS Tide, a device benchmark and PlayStation internet play._
 
 ### Android
 
@@ -112,7 +113,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Linux
 
-**The first public release of DELOS for Linux.** Everything below is new on Linux with this version: it streams from your PC and your PlayStation, with DELOS Pearl, DELOS Tide and the same interface as on Android, and installs on the Steam Deck (SteamOS) and most other Linux systems. The Linux version was Lee's idea ([@waspsoton](https://github.com/waspsoton)). He joined the DELOS team, which for now is just the two of us, and he looks after DELOS for Linux. Thanks, Lee!
+**The first public release of DELOS for Linux.** It streams from your PC and your PlayStation, with DELOS Pearl, DELOS Tide and the same interface as on Android, and installs on the Steam Deck (SteamOS) and most other Linux systems. The Linux version was Lee's idea ([@waspsoton](https://github.com/waspsoton)). He joined the DELOS team, which for now is just the two of us, and he looks after DELOS for Linux. Thanks, Lee! Below is what changed since the Linux previews.
 
 #### Added
 - **Device benchmark for DELOS Pearl and DELOS Tide:** On first start, DELOS tests your graphics chip for about half a minute under the same load as a real stream and shows, per stream size, whether DELOS Pearl, DELOS Tide and both together fit. A device that slows down after a while under full load is judged at both speeds, so a setting that only fits before it slows down shows yellow, not red. Settings, the PlayStation and per-game settings and the stream menu then show a green dot (fits), a yellow one (on the edge: it runs, but some frames may drop) or a red one (too slow: greyed out and turned off). DELOS Tide is also greyed out when the screen is too slow for extra frames, such as 60 fps on a 90 Hz screen. The result can be switched to other frame rates with L1 / R1, and a red result says up to which frame rate it would fit. You can run the test again in Settings → Display, and Ignore benchmark limits lets you turn on a red option anyway (not recommended). Unavailable settings are now shown fully grey.
@@ -228,7 +229,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Apple (beta on TestFlight)
 
-**The first version of DELOS for iPhone, iPad, Mac and Apple TV, as a beta on TestFlight.** Install it through Apple's TestFlight app; the App Store release follows.
+**The first version of DELOS for iPhone, iPad, Apple TV and Mac.** iPhone, iPad and Apple TV get it as a public beta through Apple's TestFlight app; the invite link is on the [DELOS Discord](https://discord.gg/XabhKyw4w6). The Mac app is a notarized disk image on the [DELOS for Apple release page](https://github.com/DELOS-STREAM/DELOS-apple/releases/tag/v1.7.0). The App Store release follows.
 
 #### Added
 - **PC streaming:** Find PCs on your network or add one by address, pair with a PIN or a one-time code and stream their games with a controller, keyboard, mouse or touch. DELOS wakes a sleeping PC when it knows how.
