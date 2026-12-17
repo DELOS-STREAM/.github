@@ -227,7 +227,7 @@ _The first public release for Linux and a TestFlight beta for Apple, DELOS Pearl
 - **Shorter diagnostic log for rumble:** Rumble no longer fills the diagnostic log, so the start of a stream stays in it.
 - **Clipboard errors:** When sending or getting the clipboard fails, the message no longer shows technical details that could include the copied text. (Linux: by [@waspsoton](https://github.com/waspsoton), [#15](https://github.com/DELOS-STREAM/DELOS-linux/pull/15))
 
-### Apple (beta on TestFlight)
+### Apple (beta)
 
 **The first version of DELOS for iPhone, iPad, Apple TV and Mac.** iPhone, iPad and Apple TV get it as a public beta through Apple's TestFlight app; the invite link is on the [DELOS Discord](https://discord.gg/XabhKyw4w6). The Mac app is a notarized disk image on the [DELOS for Apple release page](https://github.com/DELOS-STREAM/DELOS-apple/releases/tag/v1.7.0). The App Store release follows.
 
