@@ -17,6 +17,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Changed
 - **New installer:** DELOS-Installer opens one DELOS window that walks you through the install and always brings the newest version. When DELOS is already installed, it offers Update, Repair or Remove.
+- **Interface scale:** on a handheld's own screen DELOS now uses the screen's real size, so text and buttons are as large as on other handhelds. Settings → Appearance → Interface scale makes everything smaller or larger (80–120 %); Automatic puts it back.
+- **Easier to read:** the status bar, the button hints, the tabs and the small texts (settings help, labels, badges, game info) are larger.
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
 
 #### Fixed
@@ -25,9 +27,14 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Android
 
 #### Changed
+- **Interface scale:** DELOS now uses the real size of your screen, so text and buttons are as large on a small handheld or a phone as on a 7-inch handheld. Settings → Appearance → Interface scale makes the whole interface smaller or larger (80–120 %); Automatic puts it back.
+- **Easier to read:** the status bar, the button hints, the tabs and the small texts (settings help, labels, badges, game info) are larger.
 - **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation, instead of a screen for PCs only.
 - **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
+
+#### Fixed
+- **Small screens:** dialogs, menus, the problem and update cards and the device details fit small screens, and a focused button never touches the edge of its card.
 
 ### Apple
 
