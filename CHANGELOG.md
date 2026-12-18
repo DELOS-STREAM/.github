@@ -25,6 +25,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Android
 
 #### Changed
+- **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation, instead of a screen for PCs only.
+- **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
 
 ### Apple
