@@ -10,6 +10,11 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ## [Unreleased]
 
+### Linux
+
+#### Fixed
+- **Animated artwork speed:** animated covers and backgrounds from SteamGridDB play at their own speed again, on the home screen and in the artwork picker; before, they could run too slow or too fast.
+
 ### Apple
 
 #### Fixed
