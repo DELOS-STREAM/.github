@@ -24,6 +24,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off.
 - **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation, instead of a screen for PCs only.
 - **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
+- **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
@@ -31,7 +32,10 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Moving the window:** when DELOS runs in a window, drag it by the empty part of the top bar; its buttons and the PC | PlayStation switch still work.
 - **Small screens:** dialogs, menus, the problem and update cards and the device details fit small screens, the installer fits a small window, and a focused button never touches the edge of its card.
 - **Game info:** while you scroll, the page no longer shows behind the top bar, and its end stays clear of the button hints.
-- **Tips:** a tip no longer covers what it points at, the Play button or the game's title, and the game's name on a focused cover stays clear of the Game info button.
+- **Library end:** the last game's cover rests in the corner again instead of leaving an empty space after it.
+- **Game menu:** the Metadata menu and the IGDB match list open beside their cover again.
+- **Start screen:** the D-pad no longer lands on the PC | PlayStation switch; L1 and R1 change it.
+- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button.
 - **Animated artwork speed:** animated covers and backgrounds from SteamGridDB play at their own speed again, on the home screen and in the artwork picker; before, they could run too slow or too fast.
 
 ### Android
@@ -46,6 +50,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off.
 - **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation, instead of a screen for PCs only.
 - **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
+- **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 - **Easier number entry:** number settings accept a decimal comma and open a number keyboard.
@@ -53,7 +58,10 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Fixed
 - **Small screens:** dialogs, menus, the problem and update cards and the device details fit small screens, and a focused button never touches the edge of its card.
 - **Game info:** while you scroll, the page no longer shows behind the top bar.
-- **Tips:** a tip no longer covers what it points at, the Play button or the game's title, and the game's name on a focused cover stays clear of the Game info button.
+- **Library end:** the last game's cover rests in the corner again instead of leaving an empty space after it.
+- **Game menu:** the Metadata menu and the IGDB match list open beside their cover again.
+- **Start screen:** the D-pad no longer lands on the PC | PlayStation switch; L1 and R1 change it.
+- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button.
 - **Dialogs above the keyboard:** on phones a dialog stays above the keyboard, so its fields stay reachable while you type.
 
 ### Apple
@@ -67,13 +75,15 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Artwork on iPhone:** the artwork picker and its filter use a compact layout that fits the iPhone screen.
 - **Swipe between tabs:** swiping sideways over the settings or the artwork changes the tab.
 - **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off.
+- **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
 - **Small screens:** dialogs, menus, the problem and update cards and the device details fit small screens, and a focused button never touches the edge of its card.
 - **iPhone:** the library filter shows its choices again, and the filter, "Who's playing?" and the problem card keep clear of the Dynamic Island and dim the screen behind them as they should.
 - **Game info:** while you scroll, the page no longer shows behind the top bar.
-- **Tips:** a tip no longer covers what it points at, the Play button or the game's title, and the game's name on a focused cover stays clear of the Game info button.
+- **Start screen:** the D-pad no longer lands on the PC | PlayStation switch; L1 and R1 change it.
+- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button.
 - **Typing in a dialog on iPhone:** text fields in dialogs (the SteamGridDB key, a PC's address, a PIN, renaming) keep the keyboard again; before, the focus jumped between the field and Save and nothing could be typed.
 - **Enter the SteamGridDB key from your phone:** the QR code screen shows its code and steps again instead of an empty screen.
 - **Turning your iPad or iPhone:** DELOS turns with you to either landscape side, so a controller with its cable on the other side works too, and Control Center opens from the top again. With iPadOS's Windowed Apps, the iPad still plays a turn to portrait before it stays in landscape; choose Full Screen Apps under Settings → Multitasking & Gestures to avoid it.
