@@ -12,6 +12,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Linux
 
+#### Added
+- **Update from inside DELOS:** When a new version is out, Update downloads it, checks it, installs it and starts DELOS again, as on Android. It works for the standard package, the Flatpak and the Arch package; the Arch package asks for your password.
+
 #### Fixed
 - **Animated artwork speed:** animated covers and backgrounds from SteamGridDB play at their own speed again, on the home screen and in the artwork picker; before, they could run too slow or too fast.
 
