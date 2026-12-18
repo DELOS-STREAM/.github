@@ -32,6 +32,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation, instead of a screen for PCs only.
 - **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
+- **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
 - **Small screens:** dialogs, menus, the problem and update cards and the device details fit small screens, and a focused button never touches the edge of its card.
