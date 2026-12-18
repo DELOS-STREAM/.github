@@ -29,6 +29,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Changed
 - **Interface scale:** DELOS now uses the real size of your screen, so text and buttons are as large on a small handheld or a phone as on a 7-inch handheld. Settings → Appearance → Interface scale makes the whole interface smaller or larger (80–120 %); Automatic puts it back.
 - **Easier to read:** the status bar, the button hints, the tabs and the small texts (settings help, labels, badges, game info) are larger.
+- **Settings header:** in Settings, PlayStation settings and app settings, the title, the tabs and a round search (or Reset all) button share one row, so the list and its help are taller. Tabs keep their names on phones and scroll when they do not fit. PlayStation settings can be searched too.
+- **Start screen on phones:** the PC | PlayStation switch sits in the top bar, so the start screen fits without scrolling.
+- **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off.
 - **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation, instead of a screen for PCs only.
 - **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
@@ -36,15 +39,22 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Fixed
 - **Small screens:** dialogs, menus, the problem and update cards and the device details fit small screens, and a focused button never touches the edge of its card.
+- **Game info:** while you scroll, the page no longer shows behind the top bar.
 
 ### Apple
 
 #### Changed
 - **Interface scale:** DELOS now uses the real size of your screen, so text and buttons are as large on an iPhone or iPad as on a 7-inch handheld, and a little larger on big iPads. Settings → Appearance → Interface scale makes the whole interface smaller or larger (80–120 %); Automatic puts it back.
 - **Easier to read:** the status bar, the button hints, the tabs and the small texts (settings help, labels, badges, game info) are larger.
+- **Settings header:** in Settings, PlayStation settings and app settings, the title, the tabs and a round search (or Reset all) button share one row, so the list and its help are taller. Tabs keep their names on iPhone and scroll when they do not fit. PlayStation settings can be searched too.
+- **Start screen on iPhone:** the PC | PlayStation switch sits in the top bar, so the start screen fits without scrolling.
+- **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off.
+- **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
 - **Small screens:** dialogs, menus, the problem and update cards and the device details fit small screens, and a focused button never touches the edge of its card.
+- **iPhone:** the library filter shows its choices again, and the filter, "Who's playing?" and the problem card keep clear of the Dynamic Island and dim the screen behind them as they should.
+- **Game info:** while you scroll, the page no longer shows behind the top bar.
 - **Typing in a dialog on iPhone:** text fields in dialogs (the SteamGridDB key, a PC's address, a PIN, renaming) keep the keyboard again; before, the focus jumped between the field and Save and nothing could be typed.
 - **Enter the SteamGridDB key from your phone:** the QR code screen shows its code and steps again instead of an empty screen.
 - **Turning your iPad or iPhone:** DELOS turns with you to either landscape side, so a controller with its cable on the other side works too, and Control Center opens from the top again. With iPadOS's Windowed Apps, the iPad still plays a turn to portrait before it stays in landscape; choose Full Screen Apps under Settings → Multitasking & Gestures to avoid it.
