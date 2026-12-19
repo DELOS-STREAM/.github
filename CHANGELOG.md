@@ -80,6 +80,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Start screen:** the D-pad no longer lands on the PC | PlayStation switch; L1 and R1 change it.
 - **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button.
 - **Dialogs above the keyboard:** on phones a dialog stays above the keyboard, so its fields stay reachable while you type.
+- **Light theme:** the game menu's card is light in the light theme, so its options and the red Quit app are easy to read; in the dark theme the red is a little lighter too.
 
 ### Apple
 
@@ -98,6 +99,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
+- **Smoother library on iPhone and iPad:** the soft edge of the cover row is drawn by the system instead of on every cover, so holding a direction scrolls the library without stutter.
 - **PC names on the start screen:** a long name breaks only between words or after a hyphen, never in the middle of a word.
 - **Bitrate slider:** the knob sits where its value is: the track grows by steps, so 80 Mbps no longer sits at the far left.
 - **Tips name each button once:** a tip that shows its buttons in the text no longer repeats them at its end.
@@ -116,6 +118,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Enter the SteamGridDB key from your phone:** the QR code screen shows its code and steps again instead of an empty screen.
 - **Edge blur on the tabs:** the settings and artwork tabs blur softly at their edges again, like the other rows.
 - **Turning your iPad or iPhone:** DELOS turns with you to either landscape side, so a controller with its cable on the other side works too, and Control Center opens from the top again. With iPadOS's Windowed Apps, the iPad still plays a turn to portrait before it stays in landscape; choose Full Screen Apps under Settings → Multitasking & Gestures to avoid it.
+- **Light theme:** the info chips on Home and the red Quit app in menus are easy to read again; in the dark theme the red is a little lighter too.
 
 ## [1.7.0] - 2026-12-17
 _The first public release for Linux and a TestFlight beta for Apple, DELOS Pearl guided by our own Nacre model, a smoother DELOS Tide, a device benchmark and PlayStation internet play._
