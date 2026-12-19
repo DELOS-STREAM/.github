@@ -123,6 +123,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Turning your iPad or iPhone:** DELOS turns with you to either landscape side, so a controller with its cable on the other side works too, and Control Center opens from the top again. With iPadOS's Windowed Apps, the iPad still plays a turn to portrait before it stays in landscape; choose Full Screen Apps under Settings → Multitasking & Gestures to avoid it.
 - **Light theme:** the info chips on Home and the red Quit app in menus are easy to read again; in the dark theme the red is a little lighter too.
 - **Menus and popups:** the little arrow of a menu or a setting's popup is one piece of glass with it, no longer a darker piece stuck onto its edge.
+- **Stream menu:** the shadow under the buttons is lighter, and a help text no longer splits a number from its unit (such as 60 fps) across two lines.
 
 ## [1.7.0] - 2026-12-17
 _The first public release for Linux and a TestFlight beta for Apple, DELOS Pearl guided by our own Nacre model, a smoother DELOS Tide, a device benchmark and PlayStation internet play._
