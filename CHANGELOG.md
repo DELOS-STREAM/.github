@@ -30,6 +30,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
+- **Smoother scrolling on Linux:** the glow around the chosen cover is drawn once instead of on every frame, so scrolling the library stutters far less.
 - **PC names on the start screen:** a long name breaks only between words or after a hyphen, never in the middle of a word.
 - **Bitrate slider:** the knob sits where its value is: the track grows by steps, so 80 Mbps no longer sits at the far left.
 - **Tips name each button once:** a tip that shows its buttons in the text no longer repeats them at its end.
