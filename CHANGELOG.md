@@ -44,7 +44,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Library end:** the last game's cover rests in the corner again instead of leaving an empty space after it.
 - **Game menu:** the Metadata menu and the IGDB match list open beside their cover again.
 - **Start screen:** the D-pad no longer lands on the PC | PlayStation switch; L1 and R1 change it.
-- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button.
+- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button. Its Close button sits at the bottom in the middle, and a tall tip keeps the same round corners instead of becoming an oval.
 - **Animated artwork speed:** animated covers and backgrounds from SteamGridDB play at their own speed again, on the home screen and in the artwork picker; before, they could run too slow or too fast.
 - **Stream statistics:** the scrolling row of readings fades at its ends without blurring, so a word sliding in no longer looks cut off.
 
@@ -81,7 +81,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Library end:** the last game's cover rests in the corner again instead of leaving an empty space after it.
 - **Game menu:** the Metadata menu and the IGDB match list open beside their cover again.
 - **Start screen:** the D-pad no longer lands on the PC | PlayStation switch; L1 and R1 change it.
-- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button.
+- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button. Its Close button sits at the bottom in the middle, and a tall tip keeps the same round corners instead of becoming an oval. On your first PlayStation stream, the tip about your PlayStation's buttons stands in the middle of the screen, clear of the statistics and the game's menu.
 - **Dialogs above the keyboard:** on phones a dialog stays above the keyboard, so its fields stay reachable while you type.
 - **Light theme:** the game menu's card is light in the light theme, so its options and the red Quit app are easy to read; in the dark theme the red is a little lighter too.
 - **Stream statistics:** the scrolling row of readings fades at its ends without blurring, so a word sliding in no longer looks cut off.
@@ -117,7 +117,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Game info:** while you scroll, the page no longer shows behind the top bar.
 - **Start screen:** the D-pad no longer lands on the PC | PlayStation switch; L1 and R1 change it.
 - **Last played on iPad:** the PC card on the start screen shows the games you last played right after DELOS starts, not only after the library was opened.
-- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button.
+- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button. Its Close button sits at the bottom in the middle, and a tall tip keeps the same round corners instead of becoming an oval. On your first PlayStation stream, the tip about your PlayStation's buttons stands in the middle of the screen, clear of the statistics and the game's menu.
 - **Typing in a dialog on iPhone:** text fields in dialogs (the SteamGridDB key, a PC's address, a PIN, renaming) keep the keyboard again; before, the focus jumped between the field and Save and nothing could be typed.
 - **Enter the SteamGridDB key from your phone:** the QR code screen shows its code and steps again instead of an empty screen.
 - **Edge blur on the tabs:** the settings and artwork tabs blur softly at their edges again, like the other rows.
