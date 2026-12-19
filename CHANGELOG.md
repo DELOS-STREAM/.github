@@ -46,6 +46,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Start screen:** the D-pad no longer lands on the PC | PlayStation switch; L1 and R1 change it.
 - **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button.
 - **Animated artwork speed:** animated covers and backgrounds from SteamGridDB play at their own speed again, on the home screen and in the artwork picker; before, they could run too slow or too fast.
+- **Stream statistics:** the scrolling row of readings fades at its ends without blurring, so a word sliding in no longer looks cut off.
 
 ### Android
 
@@ -83,6 +84,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button.
 - **Dialogs above the keyboard:** on phones a dialog stays above the keyboard, so its fields stay reachable while you type.
 - **Light theme:** the game menu's card is light in the light theme, so its options and the red Quit app are easy to read; in the dark theme the red is a little lighter too.
+- **Stream statistics:** the scrolling row of readings fades at its ends without blurring, so a word sliding in no longer looks cut off.
 
 ### Apple
 
@@ -124,6 +126,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Light theme:** the info chips on Home and the red Quit app in menus are easy to read again; in the dark theme the red is a little lighter too.
 - **Menus and popups:** the little arrow of a menu or a setting's popup is one piece of glass with it, no longer a darker piece stuck onto its edge.
 - **Stream menu:** the shadow under the buttons is lighter, and a help text no longer splits a number from its unit (such as 60 fps) across two lines.
+- **Stream statistics:** the scrolling row of readings fades at its ends without blurring, so a word sliding in no longer looks cut off.
 
 ## [1.7.0] - 2026-12-17
 _The first public release for Linux and a TestFlight beta for Apple, DELOS Pearl guided by our own Nacre model, a smoother DELOS Tide, a device benchmark and PlayStation internet play._
