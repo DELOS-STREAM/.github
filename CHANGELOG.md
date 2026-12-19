@@ -91,6 +91,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button.
 - **Typing in a dialog on iPhone:** text fields in dialogs (the SteamGridDB key, a PC's address, a PIN, renaming) keep the keyboard again; before, the focus jumped between the field and Save and nothing could be typed.
 - **Enter the SteamGridDB key from your phone:** the QR code screen shows its code and steps again instead of an empty screen.
+- **Edge blur on the tabs:** the settings and artwork tabs blur softly at their edges again, like the other rows.
 - **Turning your iPad or iPhone:** DELOS turns with you to either landscape side, so a controller with its cable on the other side works too, and Control Center opens from the top again. With iPadOS's Windowed Apps, the iPad still plays a turn to portrait before it stays in landscape; choose Full Screen Apps under Settings → Multitasking & Gestures to avoid it.
 
 ## [1.7.0] - 2026-12-17
