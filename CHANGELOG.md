@@ -101,6 +101,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
+- **Smoother settings on iPhone and iPad:** switching settings tabs with L1/R1 no longer stutters, even into the long Controls tab.
 - **Smoother library on iPhone and iPad:** the soft edge of the cover row is drawn by the system instead of on every cover, so holding a direction scrolls the library without stutter.
 - **PC names on the start screen:** a long name breaks only between words or after a hyphen, never in the middle of a word.
 - **Bitrate slider:** the knob sits where its value is: the track grows by steps, so 80 Mbps no longer sits at the far left.
