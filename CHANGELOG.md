@@ -21,7 +21,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Easier to read:** the status bar, the button hints, the tabs and the small texts (settings help, labels, badges, game info) are larger.
 - **Settings header:** in Settings, PlayStation settings and app settings, the title, the tabs and a round search (or Reset all) button share one row, so the list and its help are taller. Tabs scroll when they do not fit. PlayStation settings can be searched too.
 - **Swipe between tabs:** on a touch screen, swiping sideways over the settings or the artwork changes the tab; the page follows your finger and the next tab slides in, also with L1 and R1.
-- **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off.
+- **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off. On narrow screens every setting in the list shows its value in a wide selector under its name, and a setting's help always starts with its name.
 - **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation, instead of a screen for PCs only.
 - **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
 - **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
@@ -47,7 +47,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Start screen on phones:** the PC | PlayStation switch sits in the top bar, so the start screen fits without scrolling.
 - **Tablets:** on a large tablet the library shows the game's details and ratings beside a bigger cover row, game info puts the story beside the launch trailer, the start screen shows the chosen PC with its last played games, and the settings help grows with the screen.
 - **Swipe between tabs:** on a touch screen, swiping sideways over the settings or the artwork changes the tab; the page follows your finger and the next tab slides in, also with L1 and R1.
-- **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off.
+- **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off. On narrow screens every setting in the list shows its value in a wide selector under its name, and a setting's help always starts with its name.
 - **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation, instead of a screen for PCs only.
 - **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
 - **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
@@ -76,7 +76,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **iPad:** on a large iPad the library shows the game's details and ratings beside a bigger cover row, game info puts the story beside the launch trailer, the start screen shows the chosen PC with its last played games, and the settings help grows with the screen.
 - **Artwork on iPhone:** the artwork picker and its filter use a compact layout that fits the iPhone screen.
 - **Swipe between tabs:** swiping sideways over the settings or the artwork changes the tab; the page follows your finger and the next tab slides in, also with L1 and R1.
-- **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off.
+- **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off. On narrow screens every setting in the list shows its value in a wide selector under its name, and a setting's help always starts with its name.
 - **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
