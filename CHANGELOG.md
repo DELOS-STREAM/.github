@@ -29,6 +29,11 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
+- **Bitrate slider:** the knob sits where its value is: the track grows by steps, so 80 Mbps no longer sits at the far left.
+- **Tips name each button once:** a tip that shows its buttons in the text no longer repeats them at its end.
+- **Start screen hints:** A says Open on PC settings and the profile, Pair on the add circle and Connect on a PC or console.
+- **Settings values centred:** a setting's value, arrows, slider or switch sit in the middle of its row again, also under a note such as "From profile".
+- **Battery icon:** its empty part no longer lets a red game background show through, so it never looks red while charging.
 - **Moving the window:** when DELOS runs in a window, drag it by the empty part of the top bar; its buttons and the PC | PlayStation switch still work.
 - **Small screens:** dialogs, menus, the problem and update cards and the device details fit small screens, the installer fits a small window, and a focused button never touches the edge of its card.
 - **Game info:** while you scroll, the page no longer shows behind the top bar, and its end stays clear of the button hints.
@@ -56,6 +61,11 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Easier number entry:** number settings accept a decimal comma and open a number keyboard.
 
 #### Fixed
+- **Bitrate slider:** the knob sits where its value is: the track grows by steps, so 80 Mbps no longer sits at the far left.
+- **Tips name each button once:** a tip that shows its buttons in the text no longer repeats them at its end.
+- **Start screen hints:** A says Open on PC settings and the profile, Pair on the add circle and Connect on a PC or console.
+- **Settings values centred:** a setting's value, arrows, slider or switch sit in the middle of its row again, also under a note such as "From profile".
+- **Battery icon:** its empty part no longer lets a red game background show through, so it never looks red while charging.
 - **Shoulder buttons named like your controller:** the tab badges say LB and RB on an Xbox-style controller and L1 and R1 on a PlayStation one, like the button hints.
 - **Settings help on small screens:** the help's icon gets smaller so the text fits, and with reduced motion the help steps through its pages.
 - **Small screens:** dialogs, menus, the problem and update cards and the device details fit small screens, and a focused button never touches the edge of its card.
@@ -82,6 +92,11 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
+- **Bitrate slider:** the knob sits where its value is: the track grows by steps, so 80 Mbps no longer sits at the far left.
+- **Tips name each button once:** a tip that shows its buttons in the text no longer repeats them at its end.
+- **Start screen hints:** A says Open on PC settings and the profile, Pair on the add circle and Connect on a PC or console.
+- **Settings values centred:** a setting's value, arrows, slider or switch sit in the middle of its row again, also under a note such as "From profile".
+- **Battery icon:** its empty part no longer lets a red game background show through, so it never looks red while charging.
 - **Settings help on small screens:** the help's icon gets smaller so the text fits, and with reduced motion the help steps through its pages.
 - **iPad details:** the developer and publisher card on the home screen has a fixed width and lines up with the ratings.
 - **Small screens:** dialogs, menus, the problem and update cards and the device details fit small screens, and a focused button never touches the edge of its card.
