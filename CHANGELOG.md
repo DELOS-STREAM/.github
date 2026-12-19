@@ -25,6 +25,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation, instead of a screen for PCs only.
 - **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
 - **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
+- **Game facts as tiles:** the developer, publisher, release date, port, engine and series of a game show as small tiles with icons.
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
@@ -56,6 +57,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation, instead of a screen for PCs only.
 - **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
 - **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
+- **Game facts as tiles:** the developer, publisher, release date, port, engine and series of a game show as small tiles with icons.
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 - **Easier number entry:** number settings accept a decimal comma and open a number keyboard.
@@ -88,6 +90,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Swipe between tabs:** swiping sideways over the settings or the artwork changes the tab; the page follows your finger and the next tab slides in, also with L1 and R1.
 - **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off. On narrow screens every setting in the list shows its value in a wide selector under its name, a long name beside a switch takes two lines instead of scrolling, the help under the list keeps one height while you move through it, and a setting's help always starts with its name.
 - **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
+- **Game facts as tiles:** the developer, publisher, release date, port, engine and series of a game show as small tiles with icons.
 - **Easier-to-read glass:** tips, the settings help, menus, cards and dialogs blur what lies behind them, so their text reads better; small buttons, chips and badges stay clear glass that bends the light.
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
