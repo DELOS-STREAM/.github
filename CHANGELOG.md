@@ -78,6 +78,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Swipe between tabs:** swiping sideways over the settings or the artwork changes the tab; the page follows your finger and the next tab slides in, also with L1 and R1.
 - **Settings values:** a setting's value stands beside its name whenever there is room, and long values are never cut off. On narrow screens every setting in the list shows its value in a wide selector under its name, a long name beside a switch takes two lines instead of scrolling, the help under the list keeps one height while you move through it, and a setting's help always starts with its name.
 - **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
+- **Easier-to-read glass:** tips, the settings help, menus, cards and dialogs blur what lies behind them, so their text reads better; small buttons, chips and badges stay clear glass that bends the light.
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
