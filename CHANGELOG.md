@@ -16,7 +16,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Update from inside DELOS:** When a new version is out, Update downloads it, checks it, installs it and starts DELOS again, as on Android. It works for the standard package, the Flatpak and the Arch package; the Arch package asks for your password.
 
 #### Changed
-- **Liquid glass:** buttons, chips and badges are clear glass that bends the light, and tips, the settings help, menus, cards and dialogs blur what lies behind them so their text reads well, like on Apple devices.
+- **Liquid glass:** buttons, chips and badges are clear glass that bends the light, and tips, the settings help, menus, cards and dialogs blur what lies behind them so their text reads well, like on Apple devices. Their edges catch a soft light at the top and bottom, and big glass blurs only lightly, so the background still shows through.
 - **New installer:** DELOS-Installer opens one DELOS window that walks you through the install and always brings the newest version. When DELOS is already installed, it offers Update, Repair or Remove.
 - **Interface scale:** on a handheld's own screen DELOS now uses the screen's real size, so text and buttons are as large as on other handhelds. Settings → Appearance → Interface scale makes everything smaller or larger (80–120 %); Automatic puts it back.
 - **Easier to read:** the status bar, the button hints, the tabs and the small texts (settings help, labels, badges, game info) are larger.
@@ -50,7 +50,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Android
 
 #### Changed
-- **Liquid glass:** buttons, chips and badges are clear glass that bends the light, and tips, the settings help, menus, cards and dialogs blur what lies behind them so their text reads well, like on Apple devices.
+- **Liquid glass:** buttons, chips and badges are clear glass that bends the light, and tips, the settings help, menus, cards and dialogs blur what lies behind them so their text reads well, like on Apple devices. Their edges catch a soft light that moves as you tilt the device, and big glass blurs only lightly, so the background still shows through.
 - **Interface scale:** DELOS now uses the real size of your screen, so text and buttons are as large on a small handheld or a phone as on a 7-inch handheld. Settings → Appearance → Interface scale makes the whole interface smaller or larger (80–120 %); Automatic puts it back.
 - **Easier to read:** the status bar, the button hints, the tabs and the small texts (settings help, labels, badges, game info) are larger.
 - **Settings header:** in Settings, PlayStation settings and app settings, the title, the tabs and a round search (or Reset all) button share one row, so the list and its help are taller. Tabs keep their names on phones and scroll when they do not fit. PlayStation settings can be searched too.
