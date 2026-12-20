@@ -35,7 +35,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Fixed
 - **DELOS starts again on the Steam Deck:** a DELOS left running on the desktop no longer stops it from starting in Game Mode.
-- **Smoother scrolling on Linux:** the glow around the chosen cover is drawn once instead of on every frame, so scrolling the library stutters far less.
+- **Smoother scrolling on Linux:** the glow around the chosen cover is drawn once instead of on every frame, so scrolling the library stutters far less. DELOS also keeps more covers and backgrounds ready, so scrolling back and forth stays smooth on the Steam Deck.
 - **PC names on the start screen:** a long name breaks only between words or after a hyphen, never in the middle of a word.
 - **Bitrate slider:** the knob sits where its value is: the track grows by steps, so 80 Mbps no longer sits at the far left.
 - **Tips name each button once:** a tip that shows its buttons in the text no longer repeats them at its end.
