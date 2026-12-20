@@ -27,6 +27,11 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Steam Deck on the desktop:** started from the desktop, one press of the D-pad, A or B moved DELOS twice; now it moves once.
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
 
+### Apple
+
+#### Changed
+- **Guide button:** the Home (Guide) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together.
+
 ## [1.7.1] - 2026-12-20
 _Liquid glass on Android and Linux, an interface that follows the real size of your screen, swiping between tabs, layouts that fit every screen, and fixes for Bluetooth sound, the controller on Linux and streams on Apple TV._
 
