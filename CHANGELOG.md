@@ -10,6 +10,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ## [Unreleased]
 
+## [1.7.1] - 2026-12-20
+_Liquid glass on Android and Linux, an interface that follows the real size of your screen, swiping between tabs, layouts that fit every screen, and fixes for Bluetooth sound, the controller on Linux and streams on Apple TV._
+
 ### Linux
 
 #### Added
@@ -34,6 +37,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
+- **Controller keeps working:** a rare error no longer stops the controllers for the rest of the session, and in Steam's Game Mode the menus no longer ignore the controller after Steam's own menu was open.
 - **DELOS starts again on the Steam Deck:** a DELOS left running on the desktop no longer stops it from starting in Game Mode.
 - **Smoother scrolling on Linux:** the glow around the chosen cover is drawn once instead of on every frame, so scrolling the library stutters far less. DELOS also keeps more covers and backgrounds ready, so scrolling back and forth stays smooth on the Steam Deck.
 - **PC names on the start screen:** a long name breaks only between words or after a hyphen, never in the middle of a word.
@@ -74,6 +78,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Easier number entry:** number settings accept a decimal comma and open a number keyboard.
 
 #### Fixed
+- **Sound over Bluetooth:** the game's sound no longer gets quieter after a minute while the interface sounds stay loud.
 - **PC names on the start screen:** a long name breaks only between words or after a hyphen, never in the middle of a word.
 - **Bitrate slider:** the knob sits where its value is: the track grows by steps, so 80 Mbps no longer sits at the far left.
 - **Tips name each button once:** a tip that shows its buttons in the text no longer repeats them at its end.
@@ -92,7 +97,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Light theme:** the game menu's card is light in the light theme, so its options and the red Quit app are easy to read; in the dark theme the red is a little lighter too.
 - **Stream statistics:** the scrolling row of readings fades at its ends without blurring, so a word sliding in no longer looks cut off.
 
-### Apple
+### Apple (beta)
+
+On TestFlight as a new build of 1.7.0.
 
 #### Changed
 - **Interface scale:** DELOS now uses the real size of your screen, so text and buttons are as large on an iPhone or iPad as on a 7-inch handheld, and a little larger on big iPads. Settings → Appearance → Interface scale makes the whole interface smaller or larger (80–120 %); Automatic puts it back.
@@ -110,6 +117,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
+- **Streams start on Apple TV:** DELOS no longer closes the moment a stream starts on an Apple TV.
 - **Smoother settings on iPhone and iPad:** switching settings tabs with L1/R1 no longer stutters, even into the long Controls tab.
 - **Smoother home screen on iPad:** holding the D-pad through the games no longer stutters at the soft edges of the row.
 - **PC names on the start screen:** a long name breaks only between words or after a hyphen, never in the middle of a word.
@@ -995,6 +1003,7 @@ _Fork baseline: Moonlight 12.2 merge, Android 10 minimum, dead-code removal, Del
 #### Removed
 - **Dead-code removal**: SBS 3D, performance logging and other dead code.
 
+[1.7.1]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.6.3...v1.7.0
 [1.6.3]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.6.2...v1.6.3
 [1.6.2]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.6.1...v1.6.2
