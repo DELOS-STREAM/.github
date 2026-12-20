@@ -10,6 +10,16 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ## [Unreleased]
 
+### Android
+
+#### Fixed
+- **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
+
+### Linux
+
+#### Fixed
+- **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
+
 ## [1.7.1] - 2026-12-20
 _Liquid glass on Android and Linux, an interface that follows the real size of your screen, swiping between tabs, layouts that fit every screen, and fixes for Bluetooth sound, the controller on Linux and streams on Apple TV._
 
