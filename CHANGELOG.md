@@ -17,6 +17,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Changed
 - **Liquid glass:** buttons, chips and badges are clear glass that bends the light, and tips, the settings help, menus, cards and dialogs blur what lies behind them so their text reads well, like on Apple devices. Their edges catch a soft light at the top and bottom, a thin dark line at their sides sets them off the background, and big glass blurs only lightly, so the background still shows through.
+- **Glass follows the tilt on the Steam Deck:** the bright edge of the glass moves round as you tilt the Steam Deck, as on Android and iPad.
 - **Stream menu in glass:** the stream menu's buttons, the Screenshot button and its pop-up cards are liquid glass over the game, like on the iPad, with a lighter shadow under the buttons. A help text no longer splits a number from its unit (such as 60 fps) across two lines.
 - **New installer:** DELOS-Installer opens one DELOS window that walks you through the install and always brings the newest version. When DELOS is already installed, it offers Update, Repair or Remove.
 - **Interface scale:** on a handheld's own screen DELOS now uses the screen's real size, so text and buttons are as large as on other handhelds. Settings → Appearance → Interface scale makes everything smaller or larger (80–120 %); Automatic puts it back.
@@ -33,6 +34,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
+- **DELOS starts again on the Steam Deck:** a DELOS left running on the desktop no longer stops it from starting in Game Mode.
 - **Smoother scrolling on Linux:** the glow around the chosen cover is drawn once instead of on every frame, so scrolling the library stutters far less.
 - **PC names on the start screen:** a long name breaks only between words or after a hyphen, never in the middle of a word.
 - **Bitrate slider:** the knob sits where its value is: the track grows by steps, so 80 Mbps no longer sits at the far left.
@@ -46,7 +48,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Library end:** the last game's cover rests in the corner again instead of leaving an empty space after it.
 - **Game menu:** the Metadata menu and the IGDB match list open beside their cover again.
 - **Start screen:** the D-pad no longer lands on the PC | PlayStation switch; L1 and R1 change it.
-- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button. Its Close button sits at the bottom in the middle, and a tall tip keeps the same round corners instead of becoming an oval.
+- **Tips:** a tip now appears like a bubble: it taps onto what it points at with a ripple, half a second after the screen opens, sits right beside the thing it explains, and the thing it points at stays bright above the darker background. The game's name on a focused cover stays clear of the Game info button. Its Close button sits at the bottom in the middle, and and every tip has fully round ends, however tall it is. On the smallest screens the Game info tip shows too.
 - **Animated artwork speed:** animated covers and backgrounds from SteamGridDB play at their own speed again, on the home screen and in the artwork picker; before, they could run too slow or too fast.
 - **Stream statistics:** the scrolling row of readings fades at its ends without blurring, so a word sliding in no longer looks cut off.
 
