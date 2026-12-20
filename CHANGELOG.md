@@ -20,6 +20,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Linux
 
+#### Added
+- **Discord status:** while you play, your Discord profile shows the game you stream with DELOS, its cover and how long you have played. You can turn it off in Settings → Appearance.
+
 #### Changed
 - **Guide button:** the Guide (Xbox, PS, Home) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together, or a tap of Back.
 
@@ -28,6 +31,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
 
 ### Apple
+
+#### Added
+- **Discord status on the Mac:** while you play, your Discord profile shows the game you stream with DELOS, its cover and how long you have played. You can turn it off in Settings → Appearance.
 
 #### Changed
 - **Guide button:** the Home (Guide) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together.
