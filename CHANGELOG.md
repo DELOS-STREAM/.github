@@ -38,6 +38,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Changed
 - **Guide button:** the Home (Guide) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together.
 - **Side menu on the Mac:** the side menu floats over the content as a rounded box, as on the iPad.
+- **Interface size on the Mac:** on a big screen or a TV the Mac shows the interface at the iPad Pro's size, with more room for your games.
 
 ## [1.7.1] - 2026-12-20
 _Liquid glass on Android and Linux, an interface that follows the real size of your screen, swiping between tabs, layouts that fit every screen, and fixes for Bluetooth sound, the controller on Linux and streams on Apple TV._
