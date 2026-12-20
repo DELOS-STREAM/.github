@@ -18,6 +18,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Linux
 
 #### Fixed
+- **Steam Deck on the desktop:** started from the desktop, one press of the D-pad, A or B moved DELOS twice; now it moves once.
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
 
 ## [1.7.1] - 2026-12-20
