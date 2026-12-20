@@ -109,6 +109,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Fixed
 - **Smoother settings on iPhone and iPad:** switching settings tabs with L1/R1 no longer stutters, even into the long Controls tab.
+- **Smoother home screen on iPad:** holding the D-pad through the games no longer stutters at the soft edges of the row.
 - **PC names on the start screen:** a long name breaks only between words or after a hyphen, never in the middle of a word.
 - **Bitrate slider:** the knob sits where its value is: the track grows by steps, so 80 Mbps no longer sits at the far left.
 - **Tips name each button once:** a tip that shows its buttons in the text no longer repeats them at its end.
