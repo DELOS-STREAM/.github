@@ -12,10 +12,16 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Android
 
+#### Changed
+- **Guide button:** the Guide (Xbox, PS, Home) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together, or a tap of Back.
+
 #### Fixed
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
 
 ### Linux
+
+#### Changed
+- **Guide button:** the Guide (Xbox, PS, Home) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together, or a tap of Back.
 
 #### Fixed
 - **Steam Deck on the desktop:** started from the desktop, one press of the D-pad, A or B moved DELOS twice; now it moves once.
