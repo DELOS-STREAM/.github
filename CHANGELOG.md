@@ -13,6 +13,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Android
 
 #### Changed
+- **Side menu on tablets and TVs:** on a tablet, a large window or a TV the side menu floats over the content as a rounded box, as on the iPad.
+- **Mouse wheel:** with a mouse (a Chromebook, Samsung DeX) the wheel now scrolls the library and lists smoothly, a line per notch.
 - **Guide button:** the Guide (Xbox, PS, Home) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together, or a tap of Back.
 
 #### Fixed
@@ -21,10 +23,15 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Linux
 
 #### Added
+- **On-screen controls on touch screens:** the Steam Deck's screen and other touch screens can show the on-screen gamepad during a stream (not checked in a real stream yet).
+- **PyroWave in HDR:** PyroWave streams now show in HDR on HDR screens (not checked on an HDR screen yet).
+- **Warp Drive and Warp 2:** the PC renders two or four times as many frames, for the lowest latency (not checked against a PC yet).
+- **Tips in the first stream:** the first stream shows how to open the stream menu, and the first PlayStation stream shows its buttons, as on Android.
 - **Discord status:** while you play, your Discord profile shows the game you stream with DELOS, its cover and how long you have played; outside a stream it shows where in DELOS you are. You can turn it off in Settings → Appearance.
 
 #### Changed
 - **Guide button:** the Guide (Xbox, PS, Home) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together, or a tap of Back.
+- **Side menu on big screens:** on a large monitor or a TV the side menu floats over the content as a rounded box, as on the iPad.
 
 #### Fixed
 - **Steam Deck on the desktop:** started from the desktop, one press of the D-pad, A or B moved DELOS twice; now it moves once.
@@ -33,11 +40,15 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Apple
 
 #### Added
+- **Updates on the Mac:** the Mac version from the website now finds new versions itself, downloads them and installs them with one press, then starts DELOS again.
 - **Discord status on the Mac:** while you play, your Discord profile shows the game you stream with DELOS, its cover and how long you have played; outside a stream it shows where in DELOS you are. You can turn it off in Settings → Appearance.
 
 #### Changed
 - **Guide button:** the Home (Guide) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together.
 - **Side menu on the Mac:** the side menu floats over the content as a rounded box, as on the iPad.
+- **Start screen lined up:** the PCs on the start screen and the players under Who's playing? line up with the DELOS logo.
+- **DELOS Pearl settings in the stream menu:** its settings open together as one group under Mode.
+- **Background:** the edges of the background darken softly, as on Android.
 - **Interface size on the Mac:** on a big screen or a TV the Mac shows the interface at the iPad Pro's size, with more room for your games.
 
 ## [1.7.1] - 2026-12-20
@@ -64,6 +75,10 @@ _Liquid glass on Android and Linux, an interface that follows the real size of y
 - **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
 - **Game facts as tiles:** the developer, publisher, release date, port, engine and series of a game show as small tiles with icons.
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
+- **Tab buttons named for your controller:** the LB/RB (or L1/R1) badges beside the tabs follow the controller you hold.
+- **Easier number entry:** number fields take a decimal comma too and open the number keyboard.
+- **Light theme game menu:** the game menu reads well in the light theme.
+- **Settings help on small screens:** the settings help fits small screens.
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
@@ -144,6 +159,12 @@ On TestFlight as a new build of 1.7.0.
 - **Smoother rows:** the soft edge of a row of covers or tabs fades away as the row reaches its end, the old game name glides away when you move to the next game, and the settings tabs keep the chosen tab first.
 - **Game facts as tiles:** the developer, publisher, release date, port, engine and series of a game show as small tiles with icons.
 - **Easier-to-read glass:** tips, the settings help, menus, cards and dialogs blur what lies behind them, so their text reads better; small buttons, chips and badges stay clear glass that bends the light.
+- **First start:** after the tutorial and the device check, DELOS opens its start screen, where you can pair a PC or a PlayStation.
+- **Side menu:** the menu grows wider when your streaming time needs the room, instead of cutting it short.
+- **Tab buttons named for your controller:** the LB/RB (or L1/R1) badges beside the tabs follow the controller you hold.
+- **Easier number entry:** number fields take a decimal comma too and open the number keyboard.
+- **W A S D:** the W, A, S and D keys move the focus like the arrow keys.
+- **Version on the welcome screen:** the first screen shows which version of DELOS you have.
 - **Kishi V3 Pro feels PS5 haptics (not checked on a V3 Pro yet):** the Razer Kishi V3 Pro now plays a PS5 game's DualSense haptics as detailed vibration in both grips, like the V3 Pro XL, instead of plain rumble.
 
 #### Fixed
