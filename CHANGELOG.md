@@ -49,6 +49,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Start screen lined up:** the PCs on the start screen and the players under Who's playing? line up with the DELOS logo.
 - **DELOS Pearl settings in the stream menu:** its settings open together as one group under Mode.
 - **Background:** the edges of the background darken softly, as on Android.
+- **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
 - **Interface size on the Mac:** on a big screen or a TV the Mac shows the interface at the iPad Pro's size, with more room for your games.
 
 ## [1.7.1] - 2026-12-20
