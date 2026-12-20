@@ -21,7 +21,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Linux
 
 #### Added
-- **Discord status:** while you play, your Discord profile shows the game you stream with DELOS, its cover and how long you have played. You can turn it off in Settings → Appearance.
+- **Discord status:** while you play, your Discord profile shows the game you stream with DELOS, its cover and how long you have played; outside a stream it shows where in DELOS you are. You can turn it off in Settings → Appearance.
 
 #### Changed
 - **Guide button:** the Guide (Xbox, PS, Home) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together, or a tap of Back.
@@ -33,10 +33,11 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Apple
 
 #### Added
-- **Discord status on the Mac:** while you play, your Discord profile shows the game you stream with DELOS, its cover and how long you have played. You can turn it off in Settings → Appearance.
+- **Discord status on the Mac:** while you play, your Discord profile shows the game you stream with DELOS, its cover and how long you have played; outside a stream it shows where in DELOS you are. You can turn it off in Settings → Appearance.
 
 #### Changed
 - **Guide button:** the Home (Guide) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together.
+- **Side menu on the Mac:** the side menu floats over the content as a rounded box, as on the iPad.
 
 ## [1.7.1] - 2026-12-20
 _Liquid glass on Android and Linux, an interface that follows the real size of your screen, swiping between tabs, layouts that fit every screen, and fixes for Bluetooth sound, the controller on Linux and streams on Apple TV._
