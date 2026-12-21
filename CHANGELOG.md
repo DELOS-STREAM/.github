@@ -10,7 +10,13 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ## [Unreleased]
 
+## [1.7.2] - 2026-12-22
+_A tour of the stream menu, the Guide button straight to your PC, smoother camera pans with Balanced, Steam's keyboard on the Steam Deck, and smoother streams on Apple TV._
+
 ### Android
+
+#### Added
+- **Stream menu tour:** the first time you open the stream menu, a short tour explains its buttons one by one. You can try each one, go back or end the tips. Back in the game, a tip shows how to send Guide to your PC.
 
 #### Changed
 - **Side menu on tablets and TVs:** on a tablet, a large window or a TV the side menu floats over the content as a rounded box, as on the iPad.
@@ -23,7 +29,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Library on tablets and big screens:** the game's description and tags use the whole width beside the ratings, so the tags no longer have to scroll.
 - **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
-- **Tutorial:** pressing Select + Start in the tutorial's stream lesson now opens the stream as it should.
+- **Tutorial:** pressing Select + Start in the tutorial's stream lesson now opens the stream as it should. The demo menu and the Game info card blur what is behind them, and the button to press is no longer cut off when it turns into "Nice!".
 - **Hints on TVs:** the first-use hints on a TV now show the Guide and PS buttons too; on the few TVs that keep that button for themselves, holding Back sends it instead.
 
 ### Linux
@@ -32,6 +38,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **On-screen controls on touch screens:** the Steam Deck's screen and other touch screens can show the on-screen gamepad during a stream (not checked in a real stream yet).
 - **PyroWave in HDR:** PyroWave streams now show in HDR on HDR screens (not checked on an HDR screen yet).
 - **Warp Drive and Warp 2:** the PC renders two or four times as many frames, for the lowest latency (not checked against a PC yet).
+- **Stream menu tour:** the first time you open the stream menu, a short tour explains its buttons one by one. You can try each one, go back or end the tips. Back in the game, a tip shows how to send Guide to your PC.
 - **Tips in the first stream:** the first stream shows how to open the stream menu, and the first PlayStation stream shows its buttons, as on Android.
 - **Discord status:** while you play, your Discord profile shows the game you stream with DELOS, its cover and how long you have played; outside a stream it shows where in DELOS you are. You can turn it off in Settings → Appearance.
 
@@ -41,15 +48,21 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Fixed
 - **Game details in the library:** every game in the library now gets its description, ratings and facts, not only the one you stopped on for a moment.
+- **Steam's keyboard:** text typed on Steam's keyboard (Steam + X) now reaches your PC exactly as you type it, accents, digits and @ included, whatever keyboard layout the PC uses. A keyboard you plug in still works as before, so games read it as usual.
+- **Language on the Steam Deck:** in Game Mode DELOS now uses Steam's language when you have not chosen one, even if the desktop is in another language.
+- **Steam button on the Steam Deck:** the Steam button stays Steam's, so Steam + X opens only Steam's keyboard, not the Game Bar on your PC. L4 sends Guide to your PC.
 - **Steam Deck on the desktop:** started from the desktop, one press of the D-pad, A or B moved DELOS twice; now it moves once.
 - **Library on big screens:** in a wide window or on a TV the game's description and tags use the whole width beside the ratings, so the tags no longer have to scroll.
 - **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
+- **Stream menu button on the Steam Deck:** the tips and the tutorial now say R4 opens the stream menu, as it does.
+- **Tutorial:** the demo menu and the Game info card blur what is behind them, and the button to press is no longer cut off when it turns into "Nice!".
 - **Safer updates:** the installer checks a new version before it replaces the one you have, and if an update goes wrong you can go back to the previous version with `delos-installer.sh --rollback`. Only one previous version is kept, and removing DELOS removes it too. (by [@waspsoton](https://github.com/waspsoton), [#44](https://github.com/DELOS-STREAM/DELOS-linux/pull/44))
 
 ### Apple
 
 #### Added
+- **Stream menu tour:** the first time you open the stream menu, a short tour explains its buttons one by one. You can try each one, go back or end the tips. Back in the game, a tip shows how to send Guide to your PC.
 - **Updates on the Mac:** the Mac version from the website now finds new versions itself, downloads them and installs them with one press, then starts DELOS again.
 - **Discord status on the Mac:** while you play, your Discord profile shows the game you stream with DELOS, its cover and how long you have played; outside a stream it shows where in DELOS you are. You can turn it off in Settings → Appearance.
 
@@ -65,6 +78,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Fixed
 - **Streams on Apple TV:** the Apple TV now shows the stream through the system's own video layer, as other streaming apps do, so 4K 60 FPS HDR streams play more smoothly and HDR works on every tvOS version. Effects such as DELOS Pearl and DELOS Tide still work.
 - **Apple TV switching the TV's mode:** when the Apple TV switches the TV to the stream's frame rate, DELOS now follows the new rate, so a 60 FPS stream no longer stutters on a TV that was set to 50 Hz.
+- **Smooth camera pans with Balanced:** Balanced frame pacing no longer skips a frame when frames arrive a little unevenly, so smooth camera movement no longer jitters.
 - **Game details in the library:** every game in the library now gets its description, ratings and facts, not only the one you stopped on for a moment.
 - **Library on tablets and big screens:** the game's description and tags use the whole width beside the ratings, so the tags no longer have to scroll.
 - **Keyboard on the iPhone:** the DELOS keyboard in a stream sat too far to the right, partly off the screen; now it fills the screen's width.
@@ -72,6 +86,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Video renderer in Debug info:** testers can switch how the video is drawn in Settings → About → Debug info, to compare when a stream is not smooth.
 - **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Smoother library on the Mac and Apple TV:** the moving background, the game art's slow tilt, the pulse around the selected game and animated covers now play on their own, so the library stays smooth even on a 4K TV at 144 Hz. Everything looks the same as before; the Mac also no longer draws at a needlessly high resolution.
+- **Tutorial:** pressing Select + Start in the tutorial's stream lesson now opens the stream as it should, and the Game info card blurs the covers behind it.
+- **Hints on Apple TV:** the first-use hints on Apple TV now show the Guide and PS buttons too.
 
 ## [1.7.1] - 2026-12-20
 _Liquid glass on Android and Linux, an interface that follows the real size of your screen, swiping between tabs, layouts that fit every screen, and fixes for Bluetooth sound, the controller on Linux and streams on Apple TV._
@@ -1076,6 +1092,7 @@ _Fork baseline: Moonlight 12.2 merge, Android 10 minimum, dead-code removal, Del
 #### Removed
 - **Dead-code removal**: SBS 3D, performance logging and other dead code.
 
+[1.7.2]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.7.1...v1.7.2
 [1.7.1]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.6.3...v1.7.0
 [1.6.3]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.6.2...v1.6.3
