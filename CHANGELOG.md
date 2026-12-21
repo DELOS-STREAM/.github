@@ -18,10 +18,12 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Guide button:** the Guide (Xbox, PS, Home) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together, or a tap of Back.
 
 #### Fixed
+- **Smooth camera pans with Balanced:** Balanced frame pacing no longer skips a frame when frames arrive a little unevenly, so smooth camera movement no longer jitters, as it did since 1.7.0.
 - **Game details in the library:** every game in the library now gets its description, ratings and facts, not only the one you stopped on for a moment.
 - **Library on tablets and big screens:** the game's description and tags use the whole width beside the ratings, so the tags no longer have to scroll.
 - **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
+- **Tutorial:** pressing Select + Start in the tutorial's stream lesson now opens the stream as it should.
 
 ### Linux
 
@@ -60,9 +62,13 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Interface size on the Mac:** on a big screen or a TV the Mac shows the interface at the iPad Pro's size, with more room for your games.
 
 #### Fixed
+- **Streams on Apple TV:** the Apple TV now shows the stream through the system's own video layer, as other streaming apps do, so 4K 60 FPS HDR streams play more smoothly and HDR works on every tvOS version. Effects such as DELOS Pearl and DELOS Tide still work.
+- **Apple TV switching the TV's mode:** when the Apple TV switches the TV to the stream's frame rate, DELOS now follows the new rate, so a 60 FPS stream no longer stutters on a TV that was set to 50 Hz.
 - **Game details in the library:** every game in the library now gets its description, ratings and facts, not only the one you stopped on for a moment.
 - **Library on tablets and big screens:** the game's description and tags use the whole width beside the ratings, so the tags no longer have to scroll.
 - **Keyboard on the iPhone:** the DELOS keyboard in a stream sat too far to the right, partly off the screen; now it fills the screen's width.
+- **Lighter HDR:** HDR streams on the iPhone, iPad and Mac take half the memory per frame, which leaves more room for smooth playback.
+- **Video renderer in Debug info:** testers can switch how the video is drawn in Settings → About → Debug info, to compare when a stream is not smooth.
 - **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Smoother library on the Mac and Apple TV:** the moving background, the game art's slow tilt, the pulse around the selected game and animated covers now play on their own, so the library stays smooth even on a 4K TV at 144 Hz. Everything looks the same as before; the Mac also no longer draws at a needlessly high resolution.
 
