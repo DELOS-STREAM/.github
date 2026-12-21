@@ -37,7 +37,10 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Side menu on big screens:** on a large monitor or a TV the side menu floats over the content as a rounded box, as on the iPad.
 
 #### Fixed
+- **Game details in the library:** every game in the library now gets its description, ratings and facts, not only the one you stopped on for a moment.
 - **Steam Deck on the desktop:** started from the desktop, one press of the D-pad, A or B moved DELOS twice; now it moves once.
+- **Library on big screens:** in a wide window or on a TV the game's description and tags use the whole width beside the ratings, so the tags no longer have to scroll.
+- **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
 
 ### Apple
@@ -58,6 +61,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Fixed
 - **Game details in the library:** every game in the library now gets its description, ratings and facts, not only the one you stopped on for a moment.
 - **Library on tablets and big screens:** the game's description and tags use the whole width beside the ratings, so the tags no longer have to scroll.
+- **Keyboard on the iPhone:** the DELOS keyboard in a stream sat too far to the right, partly off the screen; now it fills the screen's width.
 - **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Smoother library on the Mac and Apple TV:** the moving background, the game art's slow tilt, the pulse around the selected game and animated covers now play on their own, so the library stays smooth even on a 4K TV at 144 Hz. Everything looks the same as before; the Mac also no longer draws at a needlessly high resolution.
 
