@@ -42,6 +42,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Library on big screens:** in a wide window or on a TV the game's description and tags use the whole width beside the ratings, so the tags no longer have to scroll.
 - **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
+- **Safer updates:** the installer checks a new version before it replaces the one you have, and if an update goes wrong you can go back to the previous version with `delos-installer.sh --rollback`. Only one previous version is kept, and removing DELOS removes it too. (by [@waspsoton](https://github.com/waspsoton), [#44](https://github.com/DELOS-STREAM/DELOS-linux/pull/44))
 
 ### Apple
 
