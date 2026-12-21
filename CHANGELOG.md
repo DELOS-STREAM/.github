@@ -52,6 +52,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **The name DELOS:** the app now writes its name as DELOS everywhere, in every language.
 - **Interface size on the Mac:** on a big screen or a TV the Mac shows the interface at the iPad Pro's size, with more room for your games.
 
+#### Fixed
+- **Smoother library on the Mac:** on a big 4K TV the Mac version no longer draws at a needlessly high resolution, and the row of tags under a game's name scrolls without slowing the whole screen down.
+
 ## [1.7.1] - 2026-12-20
 _Liquid glass on Android and Linux, an interface that follows the real size of your screen, swiping between tabs, layouts that fit every screen, and fixes for Bluetooth sound, the controller on Linux and streams on Apple TV._
 
