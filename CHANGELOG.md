@@ -18,6 +18,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Guide button:** the Guide (Xbox, PS, Home) button now goes straight to your PC, so the Steam overlay or Game Bar opens with one press. The stream menu opens with Select + Start pressed together, or a tap of Back.
 
 #### Fixed
+- **Game details in the library:** every game in the library now gets its description, ratings and facts, not only the one you stopped on for a moment.
+- **Library on tablets and big screens:** the game's description and tags use the whole width beside the ratings, so the tags no longer have to scroll.
+- **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
 
 ### Linux
@@ -53,6 +56,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Interface size on the Mac:** on a big screen or a TV the Mac shows the interface at the iPad Pro's size, with more room for your games.
 
 #### Fixed
+- **Game details in the library:** every game in the library now gets its description, ratings and facts, not only the one you stopped on for a moment.
+- **Library on tablets and big screens:** the game's description and tags use the whole width beside the ratings, so the tags no longer have to scroll.
+- **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Smoother library on the Mac:** on a big 4K TV the Mac version no longer draws at a needlessly high resolution, and the row of tags under a game's name scrolls without slowing the whole screen down.
 
 ## [1.7.1] - 2026-12-20
