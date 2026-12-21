@@ -24,6 +24,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Readable labels:** the grey labels under the ratings and in the facts card get brighter over a bright game background, just enough to stay readable.
 - **Download card:** the card that shows artwork and metadata downloads blurs the covers under it again, not just the background.
 - **Tutorial:** pressing Select + Start in the tutorial's stream lesson now opens the stream as it should.
+- **Hints on TVs:** the first-use hints on a TV now show the Guide and PS buttons too; on the few TVs that keep that button for themselves, holding Back sends it instead.
 
 ### Linux
 
