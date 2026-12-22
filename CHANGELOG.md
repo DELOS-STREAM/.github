@@ -12,6 +12,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Android
 
+#### Added
+- **Problem reports from a TV:** Android TV now shows a QR code after you share the log or report a problem, so you finish on your phone.
+
 #### Fixed
 - **Settings on Android TV:** opening Settings on a TV no longer freezes DELOS or restarts the TV.
 
