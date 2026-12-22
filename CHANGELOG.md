@@ -10,6 +10,11 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ## [Unreleased]
 
+### Android
+
+#### Fixed
+- **Settings on Android TV:** opening Settings on a TV no longer freezes DELOS or restarts the TV.
+
 ## [1.7.2] - 2026-12-22
 _A tour of the stream menu, the Guide button straight to your PC, smoother camera pans with Balanced, Steam's keyboard on the Steam Deck, and smoother streams on Apple TV._
 
