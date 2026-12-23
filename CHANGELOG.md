@@ -28,6 +28,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Fixed
 - **Games row on Apple TV:** the row now always moves along with the selected game, and jumping from the first game to the last keeps it selected.
+- **Fast scrolling through games:** pressing quickly past the last game no longer makes the row jump or leaves the selected game off the screen.
 - **Sound on Apple TV:** the sound should no longer crackle or drop out on an Apple TV that is busy with a demanding stream.
 - **Virtual display on Vibepollo:** DELOS no longer turns off the PC's own virtual display setting, and with it the automatic frame limit.
 - **Siri Remote on Home:** the remote now reaches your games right after DELOS opens.
