@@ -18,6 +18,19 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Fixed
 - **Settings on Android TV:** opening Settings on a TV no longer freezes DELOS or restarts the TV.
 
+### Apple
+
+#### Added
+- **Problem reports from Apple TV:** Apple TV now shows a QR code when you report a problem, so you finish on your phone.
+
+#### Changed
+- **Faster menus on Apple TV:** the stream menu, Settings and the settings search open and move faster. Apple TVs with an A12 chip or older draw a simpler glass behind buttons.
+
+#### Fixed
+- **Sound on Apple TV:** the sound should no longer crackle or drop out on an Apple TV that is busy with a demanding stream.
+- **Siri Remote on Home:** the remote now reaches your games right after DELOS opens.
+- **Settings search on Apple TV:** the selected result is always fully visible.
+
 ## [1.7.2] - 2026-12-22
 _A tour of the stream menu, the Guide button straight to your PC, smoother camera pans with Balanced, Steam's keyboard on the Steam Deck, and smoother streams on Apple TV._
 
