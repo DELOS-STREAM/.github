@@ -29,6 +29,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Fixed
 - **Sound on Apple TV:** the sound should no longer crackle or drop out on an Apple TV that is busy with a demanding stream.
 - **Siri Remote on Home:** the remote now reaches your games right after DELOS opens.
+- **Ending a stream:** DELOS could crash in rare cases at the moment a stream ended.
+- **Settings tabs on Apple TV:** switching tabs quickly now always selects the first setting of the new tab.
 - **Settings search on Apple TV:** the selected result is always fully visible.
 
 ## [1.7.2] - 2026-12-22
