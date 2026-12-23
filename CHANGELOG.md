@@ -17,6 +17,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Fixed
 - **Settings on Android TV:** opening Settings on a TV no longer freezes DELOS or restarts the TV.
+- **HDR on more devices:** the HDR setting now also shows on devices that support HDR but describe it differently.
 
 ### Apple
 
