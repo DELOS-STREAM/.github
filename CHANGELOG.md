@@ -24,13 +24,15 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Problem reports from Apple TV:** Apple TV now shows a QR code when you report a problem, so you finish on your phone.
 
 #### Changed
-- **Faster menus on Apple TV:** the stream menu, Settings and the settings search open and move faster. Apple TVs with an A12 chip or older draw a simpler glass behind buttons.
+- **Faster menus on Apple TV:** the stream menu, Settings and the settings search open and move faster. Apple TVs with an A12 chip or older draw a simpler glass behind buttons and plain faded edges.
 
 #### Fixed
+- **Games row on Apple TV:** the row now always moves along with the selected game, and jumping from the first game to the last keeps it selected.
 - **Sound on Apple TV:** the sound should no longer crackle or drop out on an Apple TV that is busy with a demanding stream.
 - **Virtual display on Vibepollo:** DELOS no longer turns off the PC's own virtual display setting, and with it the automatic frame limit.
 - **Siri Remote on Home:** the remote now reaches your games right after DELOS opens.
 - **Ending a stream:** DELOS could crash in rare cases at the moment a stream ended.
+- **Screenshots on iPhone:** a screenshot of an HDR stream made with the iPhone's buttons is no longer upside down.
 - **Settings tabs on Apple TV:** switching tabs quickly now always selects the first setting of the new tab.
 - **Settings search on Apple TV:** the selected result is always fully visible.
 
