@@ -28,6 +28,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Fixed
 - **Sound on Apple TV:** the sound should no longer crackle or drop out on an Apple TV that is busy with a demanding stream.
+- **Virtual display on Vibepollo:** DELOS no longer turns off the PC's own virtual display setting, and with it the automatic frame limit.
 - **Siri Remote on Home:** the remote now reaches your games right after DELOS opens.
 - **Ending a stream:** DELOS could crash in rare cases at the moment a stream ended.
 - **Settings tabs on Apple TV:** switching tabs quickly now always selects the first setting of the new tab.
