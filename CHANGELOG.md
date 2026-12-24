@@ -38,7 +38,7 @@ _The full Home and your own look on TVs, smoother menus on Android TV and Apple 
 - **Steady HDR brightness:** the Compact statistics and the volume dial no longer change the brightness of an HDR stream.
 - **HDR on more devices:** the HDR setting now also shows on devices that support HDR but describe it differently.
 
-### Apple
+### Apple (beta, TestFlight 10703)
 
 #### Added
 - **Problem reports from Apple TV:** Apple TV now shows a QR code when you report a problem, so you finish on your phone.
@@ -138,7 +138,7 @@ _A tour of the stream menu, the Guide button straight to your PC, smoother camer
 - **Tutorial:** the demo menu and the Game info card blur what is behind them, and the button to press is no longer cut off when it turns into "Nice!".
 - **Safer updates:** the installer checks a new version before it replaces the one you have, and if an update goes wrong you can go back to the previous version with `delos-installer.sh --rollback`. Only one previous version is kept, and removing DELOS removes it too. (by [@waspsoton](https://github.com/waspsoton), [#44](https://github.com/DELOS-STREAM/DELOS-linux/pull/44))
 
-### Apple
+### Apple (beta, TestFlight 10702)
 
 #### Added
 - **Stream menu tour:** the first time you open the stream menu, a short tour explains its buttons one by one. You can try each one, go back or end the tips. Back in the game, a tip shows how to send Guide to your PC.
