@@ -10,6 +10,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ## [Unreleased]
 
+## [1.7.3] - 2026-12-24
+_The full Home and your own look on TVs, smoother menus on Android TV and Apple TV, calmer fast scrolling everywhere, and streams on iPhone and iPad that close and return properly._
+
 ### Android
 
 #### Added
@@ -75,6 +78,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **DELOS background:** the Animated background setting has a new name, so it is not confused with App background.
 
 #### Fixed
+- **Your own Steam Input layouts on the Steam Deck:** DELOS now follows the controller layout you set in Steam, so a stick used as a mouse should no longer jitter. Not tested on a Steam Deck yet. (by [@waspsoton](https://github.com/waspsoton), [#56](https://github.com/DELOS-STREAM/DELOS-linux/issues/56))
 - **Sound in long streams:** if the sound stops during a stream, DELOS starts it again, and the back buttons and the stream menu keep working.
 - **Smoother Balanced:** slow camera pans with Balanced frame pacing no longer judder.
 - **Waiting for the PC:** if the PC is still waking up or starting, DELOS tries again instead of failing at once.
@@ -1167,6 +1171,7 @@ _Fork baseline: Moonlight 12.2 merge, Android 10 minimum, dead-code removal, Del
 #### Removed
 - **Dead-code removal**: SBS 3D, performance logging and other dead code.
 
+[1.7.3]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.7.2...v1.7.3
 [1.7.2]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.7.1...v1.7.2
 [1.7.1]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.6.3...v1.7.0
