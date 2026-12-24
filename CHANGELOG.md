@@ -15,7 +15,11 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Added
 - **Problem reports from a TV:** Android TV now shows a QR code after you share the log or report a problem, so you finish on your phone.
 
+#### Changed
+- **Smoother menus on Android TV:** moving between games and through menus is lighter work for TVs and TV boxes. They draw a simpler look, without glows and with still backgrounds.
+
 #### Fixed
+- **View button on NVIDIA Shield TV:** the View (−) button of a controller now opens the side menu.
 - **Settings on Android TV:** opening Settings on a TV no longer freezes DELOS or restarts the TV.
 - **HDR on more devices:** the HDR setting now also shows on devices that support HDR but describe it differently.
 
@@ -25,7 +29,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Problem reports from Apple TV:** Apple TV now shows a QR code when you report a problem, so you finish on your phone.
 
 #### Changed
-- **Faster menus on Apple TV:** the stream menu, Settings and the settings search open and move faster. Apple TVs with an A12 chip or older draw a simpler glass behind buttons and plain faded edges.
+- **Faster menus on Apple TV:** the stream menu, Settings and the settings search open and move faster. Apple TVs with an A12 chip or older draw a simpler look: plain panels, still backgrounds and no glows.
+- **Lighter sharpening:** Sharpen only needs clearly less graphics power, which helps most on older Apple TVs.
 
 #### Fixed
 - **Games row on Apple TV:** the row now always moves along with the selected game, and jumping from the first game to the last keeps it selected.
@@ -37,6 +42,24 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Screenshots on iPhone:** a screenshot of an HDR stream made with the iPhone's buttons is no longer upside down.
 - **Settings tabs on Apple TV:** switching tabs quickly now always selects the first setting of the new tab.
 - **Settings search on Apple TV:** the selected result is always fully visible.
+- **HDR on PCs without it:** when your PC cannot stream HDR, DELOS now tells you and streams in SDR.
+- **Mouse clicks from a controller:** a click you hold while turning mouse emulation off no longer stays pressed on the PC.
+- **Guide button tip:** the tip after the stream menu tour now shows for your connected controller even if you last touched the screen.
+
+### Linux
+
+#### Added
+- **Rumble feel in Settings:** you can now choose the Rumble feel in Settings, for each game and for PlayStation.
+
+#### Fixed
+- **Sound in long streams:** if the sound stops during a stream, DELOS starts it again, and the back buttons and the stream menu keep working.
+- **Smoother Balanced:** slow camera pans with Balanced frame pacing no longer judder.
+- **Waiting for the PC:** if the PC is still waking up or starting, DELOS tries again instead of failing at once.
+- **Clear messages when a stream cannot start:** DELOS now says why, for example when the PC no longer knows this device.
+- **Fast and ultrawide screens:** Warp Drive and Warp 2 now start at high frame rates, and so do streams at 5120 × 1440 and above 240 Hz.
+- **Streaming over a VPN:** streams through a VPN now use smaller packets that fit the connection.
+- **HDR on PCs without it:** DELOS tells you when the PC cannot stream HDR and continues in SDR.
+- **Virtual controller:** the PC no longer keeps the virtual controller after a stream.
 
 ## [1.7.2] - 2026-12-22
 _A tour of the stream menu, the Guide button straight to your PC, smoother camera pans with Balanced, Steam's keyboard on the Steam Deck, and smoother streams on Apple TV._
