@@ -21,6 +21,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Fixed
 - **View button on NVIDIA Shield TV:** the View (−) button of a controller now opens the side menu.
 - **Settings on Android TV:** opening Settings on a TV no longer freezes DELOS or restarts the TV.
+- **Steady HDR brightness:** the Compact statistics and the volume dial no longer change the brightness of an HDR stream.
 - **HDR on more devices:** the HDR setting now also shows on devices that support HDR but describe it differently.
 
 ### Apple
@@ -50,6 +51,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Added
 - **Rumble feel in Settings:** you can now choose the Rumble feel in Settings, for each game and for PlayStation.
+
+#### Changed
+- **Full look on a TV:** DELOS in Steam's Big Picture on a TV now has all its effects, and DELOS Pearl and DELOS Tide in Settings.
 
 #### Fixed
 - **Sound in long streams:** if the sound stops during a stream, DELOS starts it again, and the back buttons and the stream menu keep working.
