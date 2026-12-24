@@ -17,10 +17,12 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Changed
 - **Smoother menus on Android TV:** moving between games and through menus is lighter work for TVs and TV boxes. They draw a simpler look, without glows and with still backgrounds.
+- **Softer scrolling on Android TV:** the row of games now glides and slows down gently, as on other devices.
 
 #### Fixed
 - **View button on NVIDIA Shield TV:** the View (−) button of a controller now opens the side menu.
 - **Settings on Android TV:** opening Settings on a TV no longer freezes DELOS or restarts the TV.
+- **Settings tabs on Android TV:** the tabs now stay in place while you move over them, and Up from the first setting takes you to the open tab.
 - **Steady HDR brightness:** the Compact statistics and the volume dial no longer change the brightness of an HDR stream.
 - **HDR on more devices:** the HDR setting now also shows on devices that support HDR but describe it differently.
 
