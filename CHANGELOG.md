@@ -19,6 +19,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **The full Home on TVs:** Android TV now shows the game's description, ratings, developer and publisher right on Home, as tablets do.
 - **Smoother menus on Android TV:** moving between games and through menus is lighter work for TVs and TV boxes. They draw a simpler look, without glows and with still backgrounds.
 - **Your own look on Android TV:** the theme, background, blur and opacity can now be chosen on a TV too.
+- **Room at the edges of a TV:** the interface keeps a safe distance from the edges, so a TV that crops the picture cuts nothing off.
 - **Calmer fast scrolling:** when you hold a direction, games pass at a steady pace and their details appear where you stop.
 - **DELOS background:** the Animated background setting has a new name, so it is not confused with App background.
 - **Softer scrolling on Android TV:** the row of games now glides and slows down gently, as on other devices.
@@ -26,6 +27,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Fixed
 - **Colors of cards and menus:** they now follow the color palette you choose instead of staying blue.
 - **App settings on tablets and TVs:** the rows no longer run under the help panel.
+- **Game info on Android TV:** the page no longer runs under the logo and the button hints while you scroll.
 - **Nebula on TVs:** the Nebula background no longer breaks into squares.
 - **View button on NVIDIA Shield TV:** the View (−) button of a controller now opens the side menu.
 - **Settings on Android TV:** opening Settings on a TV no longer freezes DELOS or restarts the TV.
@@ -47,6 +49,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Fixed
 - **Colors of cards and menus:** they now follow the color palette you choose instead of staying blue.
+- **Leaving DELOS during a stream:** on iPhone and iPad the stream now closes properly when you go to the Home Screen and connects again when you return. A short look at your notifications does not interrupt it.
+- **Disconnect and Quit app:** you are back in the library at once, even when the PC answers slowly.
 - **Games row on Apple TV:** the row now always moves along with the selected game, and jumping from the first game to the last keeps it selected.
 - **Fast scrolling through games:** pressing quickly past the last game no longer makes the row jump or leaves the selected game off the screen.
 - **Sound on Apple TV:** the sound should no longer crackle or drop out on an Apple TV that is busy with a demanding stream.
