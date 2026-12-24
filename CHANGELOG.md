@@ -16,10 +16,16 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Problem reports from a TV:** Android TV now shows a QR code after you share the log or report a problem, so you finish on your phone.
 
 #### Changed
+- **The full Home on TVs:** Android TV now shows the game's description, ratings, developer and publisher right on Home, as tablets do.
 - **Smoother menus on Android TV:** moving between games and through menus is lighter work for TVs and TV boxes. They draw a simpler look, without glows and with still backgrounds.
+- **Your own look on Android TV:** the theme, background, blur and opacity can now be chosen on a TV too.
+- **Calmer fast scrolling:** when you hold a direction, games pass at a steady pace and their details appear where you stop.
+- **DELOS background:** the Animated background setting has a new name, so it is not confused with App background.
 - **Softer scrolling on Android TV:** the row of games now glides and slows down gently, as on other devices.
 
 #### Fixed
+- **Colors of cards and menus:** they now follow the color palette you choose instead of staying blue.
+- **Nebula on TVs:** the Nebula background no longer breaks into squares.
 - **View button on NVIDIA Shield TV:** the View (−) button of a controller now opens the side menu.
 - **Settings on Android TV:** opening Settings on a TV no longer freezes DELOS or restarts the TV.
 - **Settings tabs on Android TV:** the tabs now stay in place while you move over them, and Up from the first setting takes you to the open tab.
