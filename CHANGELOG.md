@@ -17,6 +17,13 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Streams at unusual screen sizes:** a stream at the device's own resolution or at a custom size now starts even when that size is an odd number of pixels.
 - **PC names:** DELOS no longer calls every PC a Vibepollo while it connects and pairs.
 
+### Linux
+
+#### Fixed
+- **Readable text everywhere:** the stream menu and everything else drawn over the game is readable in the light theme too, and the smallest texts are larger.
+- **Streams at unusual screen sizes:** a stream at the screen's own resolution or at a custom size now starts even when that size is an odd number of pixels.
+- **PC names:** DELOS no longer calls every PC a Vibepollo while it connects and pairs.
+
 ### Apple (beta, TestFlight)
 
 #### Fixed
