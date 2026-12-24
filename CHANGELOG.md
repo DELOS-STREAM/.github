@@ -25,6 +25,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Fixed
 - **Colors of cards and menus:** they now follow the color palette you choose instead of staying blue.
+- **App settings on tablets and TVs:** the rows no longer run under the help panel.
 - **Nebula on TVs:** the Nebula background no longer breaks into squares.
 - **View button on NVIDIA Shield TV:** the View (−) button of a controller now opens the side menu.
 - **Settings on Android TV:** opening Settings on a TV no longer freezes DELOS or restarts the TV.
@@ -38,10 +39,14 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Problem reports from Apple TV:** Apple TV now shows a QR code when you report a problem, so you finish on your phone.
 
 #### Changed
+- **The full Home on Apple TV:** Home now shows the game's description, ratings, developer and publisher, as on an iPad.
 - **Faster menus on Apple TV:** the stream menu, Settings and the settings search open and move faster. Apple TVs with an A12 chip or older draw a simpler look: plain panels, still backgrounds and no glows.
 - **Lighter sharpening:** Sharpen only needs clearly less graphics power, which helps most on older Apple TVs.
+- **Calmer fast scrolling:** when you hold a direction, games pass at a steady pace and their details appear where you stop.
+- **DELOS background:** the Animated background setting has a new name, so it is not confused with App background.
 
 #### Fixed
+- **Colors of cards and menus:** they now follow the color palette you choose instead of staying blue.
 - **Games row on Apple TV:** the row now always moves along with the selected game, and jumping from the first game to the last keeps it selected.
 - **Fast scrolling through games:** pressing quickly past the last game no longer makes the row jump or leaves the selected game off the screen.
 - **Sound on Apple TV:** the sound should no longer crackle or drop out on an Apple TV that is busy with a demanding stream.
@@ -62,6 +67,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Changed
 - **Full look on a TV:** DELOS in Steam's Big Picture on a TV now has all its effects, and DELOS Pearl and DELOS Tide in Settings.
+- **Calmer fast scrolling:** when you hold a direction, games pass at a steady pace and their details appear where you stop.
+- **DELOS background:** the Animated background setting has a new name, so it is not confused with App background.
 
 #### Fixed
 - **Sound in long streams:** if the sound stops during a stream, DELOS starts it again, and the back buttons and the stream menu keep working.
@@ -72,6 +79,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Streaming over a VPN:** streams through a VPN now use smaller packets that fit the connection.
 - **HDR on PCs without it:** DELOS tells you when the PC cannot stream HDR and continues in SDR.
 - **Virtual controller:** the PC no longer keeps the virtual controller after a stream.
+- **Colors of cards and menus:** they now follow the color palette you choose instead of staying blue.
 
 ## [1.7.2] - 2026-12-22
 _A tour of the stream menu, the Guide button straight to your PC, smoother camera pans with Balanced, Steam's keyboard on the Steam Deck, and smoother streams on Apple TV._
