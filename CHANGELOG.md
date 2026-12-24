@@ -40,7 +40,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Changed
 - **The full Home on Apple TV:** Home now shows the game's description, ratings, developer and publisher, as on an iPad.
-- **Faster menus on Apple TV:** the stream menu, Settings and the settings search open and move faster. Apple TVs with an A12 chip or older draw a simpler look: plain panels, still backgrounds and no glows.
+- **Faster menus on Apple TV:** the stream menu, Settings and the settings search open and move faster. Apple TV draws a simpler look: plain panels, still backgrounds and no glows.
 - **Lighter sharpening:** Sharpen only needs clearly less graphics power, which helps most on older Apple TVs.
 - **Calmer fast scrolling:** when you hold a direction, games pass at a steady pace and their details appear where you stop.
 - **DELOS background:** the Animated background setting has a new name, so it is not confused with App background.
