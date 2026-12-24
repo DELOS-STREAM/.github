@@ -138,7 +138,7 @@ _A tour of the stream menu, the Guide button straight to your PC, smoother camer
 - **Tutorial:** the demo menu and the Game info card blur what is behind them, and the button to press is no longer cut off when it turns into "Nice!".
 - **Safer updates:** the installer checks a new version before it replaces the one you have, and if an update goes wrong you can go back to the previous version with `delos-installer.sh --rollback`. Only one previous version is kept, and removing DELOS removes it too. (by [@waspsoton](https://github.com/waspsoton), [#44](https://github.com/DELOS-STREAM/DELOS-linux/pull/44))
 
-### Apple (beta, TestFlight 10702)
+### Apple (beta, TestFlight 10702.1)
 
 #### Added
 - **Stream menu tour:** the first time you open the stream menu, a short tour explains its buttons one by one. You can try each one, go back or end the tips. Back in the game, a tip shows how to send Guide to your PC.
@@ -259,7 +259,7 @@ _Liquid glass on Android and Linux, an interface that follows the real size of y
 - **Light theme:** the game menu's card is light in the light theme, so its options and the red Quit app are easy to read; in the dark theme the red is a little lighter too.
 - **Stream statistics:** the scrolling row of readings fades at its ends without blurring, so a word sliding in no longer looks cut off.
 
-### Apple (beta)
+### Apple (beta, TestFlight 10700.8)
 
 On TestFlight as a new build of 1.7.0.
 
@@ -528,7 +528,7 @@ _The first public release for Linux and a TestFlight beta for Apple, DELOS Pearl
 - **Shorter diagnostic log for rumble:** Rumble no longer fills the diagnostic log, so the start of a stream stays in it.
 - **Clipboard errors:** When sending or getting the clipboard fails, the message no longer shows technical details that could include the copied text. (Linux: by [@waspsoton](https://github.com/waspsoton), [#15](https://github.com/DELOS-STREAM/DELOS-linux/pull/15))
 
-### Apple (beta)
+### Apple (beta, TestFlight 10700.7)
 
 **The first version of DELOS for iPhone, iPad, Apple TV and Mac.** iPhone, iPad and Apple TV get it as a public beta through Apple's TestFlight app; the invite link is on the [DELOS Discord](https://discord.gg/XabhKyw4w6). The Mac app is a notarized disk image on the [DELOS for Apple release page](https://github.com/DELOS-STREAM/DELOS-apple/releases/tag/v1.7.0). The App Store release follows.
 
