@@ -10,6 +10,21 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ## [Unreleased]
 
+### Android
+
+#### Fixed
+- **Readable text everywhere:** the stream menu and everything else drawn over the game is readable in the light theme too, and the smallest texts are larger.
+- **Streams at unusual screen sizes:** a stream at the device's own resolution or at a custom size now starts even when that size is an odd number of pixels.
+- **PC names:** DELOS no longer calls every PC a Vibepollo while it connects and pairs.
+
+### Apple (beta, TestFlight)
+
+#### Fixed
+- **Readable text everywhere:** the stream menu and everything else drawn over the game is readable in the light theme too, and the smallest texts are larger.
+- **The device's own resolution:** streams at the device's own resolution should now start on iPhone Duo and on other iPhones with an odd screen size.
+- **Opening the stream menu by touch:** a swipe from the very bottom edge now opens the stream menu instead of leaving DELOS or doing nothing.
+- **PC names:** DELOS no longer calls every PC a Vibepollo while it connects and pairs.
+
 ## [1.7.3] - 2026-12-24
 _The full Home and your own look on TVs, smoother menus on Android TV and Apple TV, calmer fast scrolling everywhere, and streams on iPhone and iPad that close and return properly._
 
