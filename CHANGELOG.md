@@ -13,24 +13,43 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Android
 
 #### Fixed
+- **Lower latency:** the picture reaches the screen sooner, most of all in 60 FPS streams on 120 Hz screens and on Snapdragon devices with Android 13 or newer, which now always decode in their fastest mode.
+- **Streams that did not start on Wi-Fi 7:** on some devices the connection broke down just as a stream started. It now stays up.
+- **DELOS no longer freezes when the PC is asleep or off:** coming back to the library works at once.
+- **Smoother library:** moving through your games one by one no longer stutters, and the decorations around it use less power.
+- **Dual screens:** the game on the second screen changes at once, with a short glide that no longer slows the main screen down.
 - **Readable text everywhere:** the stream menu and everything else drawn over the game is readable in the light theme too, and the smallest texts are larger.
 - **Streams at unusual screen sizes:** a stream at the device's own resolution or at a custom size now starts even when that size is an odd number of pixels.
+- **Sound after a Wi-Fi hiccup:** delayed sound catches up with the picture instead of staying late.
+- **PlayStation buttons:** a press lost on the way to the console is sent again much sooner.
 - **PC names:** DELOS no longer calls every PC a Vibepollo while it connects and pairs.
+- **TV remote and the DELOS keyboard:** the remote now moves on the keyboard, types and closes it.
+- **Holding a direction at the end of the library:** the row goes round once and runs on, or stops at the end, instead of creeping along with no game selected.
 
 ### Linux
 
 #### Fixed
+- **Smoother library:** moving through your games one by one no longer stutters, and the decorations around it use less power.
 - **Readable text everywhere:** the stream menu and everything else drawn over the game is readable in the light theme too, and the smallest texts are larger.
 - **Streams at unusual screen sizes:** a stream at the screen's own resolution or at a custom size now starts even when that size is an odd number of pixels.
+- **Controllers:** the sticks and buttons are read more often, which shortens the way to the game on screens faster than 60 Hz.
+- **Sound after a Wi-Fi hiccup:** delayed sound catches up with the picture instead of staying late, and a lost packet no longer holds it up.
+- **PlayStation buttons:** a press lost on the way to the console is sent again much sooner.
 - **PC names:** DELOS no longer calls every PC a Vibepollo while it connects and pairs.
+- **Holding a direction at the end of the library:** the row goes round once and runs on, or stops at the end, instead of creeping along with no game selected.
 
 ### Apple (beta, TestFlight)
 
 #### Fixed
+- **Lighter interface:** the decorations of the interface and the Nebula and Bokeh backgrounds use less power.
+- **Lower latency:** after a late picture the stream catches up instead of staying a little behind.
 - **Readable text everywhere:** the stream menu and everything else drawn over the game is readable in the light theme too, and the smallest texts are larger.
 - **The device's own resolution:** streams at the device's own resolution should now start on iPhone Duo and on other iPhones with an odd screen size.
 - **Opening the stream menu by touch:** a swipe from the very bottom edge now opens the stream menu instead of leaving DELOS or doing nothing.
+- **Sound after a Wi-Fi hiccup:** delayed sound catches up with the picture instead of staying late.
+- **PlayStation buttons:** a press lost on the way to the console is sent again much sooner.
 - **PC names:** DELOS no longer calls every PC a Vibepollo while it connects and pairs.
+- **Holding a direction at the end of the library:** the row goes round once and runs on, or stops at the end, instead of creeping along with no game selected.
 
 ## [1.7.3] - 2026-12-24
 _The full Home and your own look on TVs, smoother menus on Android TV and Apple TV, calmer fast scrolling everywhere, and streams on iPhone and iPad that close and return properly._
