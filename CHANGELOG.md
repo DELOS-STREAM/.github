@@ -29,6 +29,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Linux
 
 #### Fixed
+- **A stick set as a mouse in Steam:** the game's camera no longer stutters back while you turn it, with or without HDR, and it turns as far as you push the stick. The same goes for any mouse captured by the stream.
 - **Smoother library:** moving through your games one by one no longer stutters, and the decorations around it use less power.
 - **Readable text everywhere:** the stream menu and everything else drawn over the game is readable in the light theme too, and the smallest texts are larger.
 - **Streams at unusual screen sizes:** a stream at the screen's own resolution or at a custom size now starts even when that size is an odd number of pixels.
