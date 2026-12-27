@@ -12,6 +12,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Android
 
+#### Changed
+- **DELOS version on the start screen:** it stands in the bottom right corner, on the PC and the PlayStation side.
+
 #### Fixed
 - **Remote Input stays connected:** using the device as a controller for the PC in front of you no longer ends after ten seconds with a video error, and the screen says what it does.
 - **Statistics and DELOS Geranos:** the statistics no longer lie over the touch controls.
