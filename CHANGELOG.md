@@ -18,6 +18,12 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Dual screens:** the game on the second screen changes at once, with a short glide that no longer slows the main screen down.
 - **TV remote and the DELOS keyboard:** the remote now moves on the keyboard, types and closes it.
 
+### Apple (beta, not yet on TestFlight)
+
+#### Fixed
+- **Remote Input stays connected:** using the device as a controller for the PC in front of you no longer ends after a few seconds, and the screen says what it does.
+- **Statistics and DELOS Geranos:** on iPhone and iPad the statistics no longer lie over the touch controls.
+
 ## [1.7.4] - 2026-12-27
 _Lower latency everywhere, smooth streams and a steady camera on the Steam Deck, and a library that no longer stutters or waits for a sleeping PC._
 
