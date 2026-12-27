@@ -31,6 +31,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Added
 - **iPhone Duo in every pose:** the welcome shows what DELOS does closed, open, bent like a book and standing on a table, and the tutorial lets you try each pose. Both halves of the display are always used, no cover lies on the fold, and everything glides to its new place when you bend or open the phone.
+- **Theme Auto:** DELOS can follow your device's light or dark mode and changes with it at once.
 
 #### Changed
 - **DELOS version on the start screen:** it stands in the bottom right corner, on the PC and the PlayStation side.
