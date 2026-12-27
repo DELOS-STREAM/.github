@@ -13,17 +13,24 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Android
 
 #### Fixed
+- **Dual screens:** the game on the second screen changes at once, with a short glide that no longer slows the main screen down.
+- **TV remote and the DELOS keyboard:** the remote now moves on the keyboard, types and closes it.
+
+## [1.7.4] - 2026-12-27
+_Lower latency everywhere, smooth streams and a steady camera on the Steam Deck, and a library that no longer stutters or waits for a sleeping PC._
+
+### Android
+
+#### Fixed
 - **Lower latency:** the picture reaches the screen sooner, most of all in 60 FPS streams on 120 Hz screens and on Snapdragon devices with Android 13 or newer, which now always decode in their fastest mode.
 - **Streams that did not start on Wi-Fi 7:** on some devices the connection broke down just as a stream started. It now stays up.
 - **DELOS no longer freezes when the PC is asleep or off:** coming back to the library works at once.
 - **Smoother library:** moving through your games one by one no longer stutters, and the decorations around it use less power.
-- **Dual screens:** the game on the second screen changes at once, with a short glide that no longer slows the main screen down.
 - **Readable text everywhere:** the stream menu and everything else drawn over the game is readable in the light theme too, and the smallest texts are larger.
 - **Streams at unusual screen sizes:** a stream at the device's own resolution or at a custom size now starts even when that size is an odd number of pixels.
 - **Sound after a Wi-Fi hiccup:** delayed sound catches up with the picture instead of staying late.
 - **PlayStation buttons:** a press lost on the way to the console is sent again much sooner.
 - **PC names:** DELOS no longer calls every PC a Vibepollo while it connects and pairs.
-- **TV remote and the DELOS keyboard:** the remote now moves on the keyboard, types and closes it.
 - **Holding a direction at the end of the library:** the row goes round once and runs on, or stops at the end, instead of creeping along with no game selected.
 
 ### Linux
@@ -40,7 +47,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **PC names:** DELOS no longer calls every PC a Vibepollo while it connects and pairs.
 - **Holding a direction at the end of the library:** the row goes round once and runs on, or stops at the end, instead of creeping along with no game selected.
 
-### Apple (beta, TestFlight)
+### Apple (beta, TestFlight 1.7.3 build 10703.1)
 
 #### Fixed
 - **Lighter interface:** the decorations of the interface and the Nebula and Bokeh backgrounds use less power.
@@ -1214,6 +1221,7 @@ _Fork baseline: Moonlight 12.2 merge, Android 10 minimum, dead-code removal, Del
 #### Removed
 - **Dead-code removal**: SBS 3D, performance logging and other dead code.
 
+[1.7.4]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.7.3...v1.7.4
 [1.7.3]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.7.2...v1.7.3
 [1.7.2]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.7.1...v1.7.2
 [1.7.1]: https://github.com/DELOS-STREAM/DELOS-android/compare/v1.7.0...v1.7.1
