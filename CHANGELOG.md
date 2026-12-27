@@ -24,6 +24,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Statistics and DELOS Geranos:** the statistics no longer lie over the touch controls.
 - **Dual screens:** the game on the second screen changes at once, with a short glide that no longer slows the main screen down.
 - **TV remote and the DELOS keyboard:** the remote now moves on the keyboard, types and closes it.
+- **Light theme:** circles, cards and buttons no longer have black lines at their sides.
 - **Streaming time on the home screen:** the texts under a game are no longer cut at the top while you change games.
 
 ### Apple (beta, not yet on TestFlight)
