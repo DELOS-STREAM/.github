@@ -24,8 +24,12 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Apple (beta, not yet on TestFlight)
 
+#### Added
+- **iPhone Duo in every pose:** the welcome shows what DELOS does closed, open, bent like a book and standing on a table, and the tutorial lets you try each pose. Both halves of the display are always used, no cover lies on the fold, and everything glides to its new place when you bend or open the phone.
+
 #### Changed
 - **DELOS version on the start screen:** it stands in the bottom right corner, on the PC and the PlayStation side.
+- **XBOX in capitals:** the texts write the name the way it is officially written now.
 
 #### Fixed
 - **Remote Input stays connected:** using the device as a controller for the PC in front of you no longer ends after a few seconds, and the screen says what it does.
