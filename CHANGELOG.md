@@ -47,7 +47,7 @@ _Lower latency everywhere, smooth streams and a steady camera on the Steam Deck,
 - **PC names:** DELOS no longer calls every PC a Vibepollo while it connects and pairs.
 - **Holding a direction at the end of the library:** the row goes round once and runs on, or stops at the end, instead of creeping along with no game selected.
 
-### Apple (beta, TestFlight 1.7.3 build 10703.1)
+### Apple (beta, TestFlight 1.7.3 build 10703.1; Mac 1.7.4)
 
 #### Fixed
 - **Lighter interface:** the decorations of the interface and the Nebula and Bokeh backgrounds use less power.
