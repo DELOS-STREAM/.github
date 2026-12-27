@@ -13,6 +13,8 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Android
 
 #### Fixed
+- **Remote Input stays connected:** using the device as a controller for the PC in front of you no longer ends after ten seconds with a video error, and the screen says what it does.
+- **Statistics and DELOS Geranos:** the statistics no longer lie over the touch controls.
 - **Dual screens:** the game on the second screen changes at once, with a short glide that no longer slows the main screen down.
 - **TV remote and the DELOS keyboard:** the remote now moves on the keyboard, types and closes it.
 
