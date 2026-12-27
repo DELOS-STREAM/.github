@@ -23,6 +23,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Apple (beta, not yet on TestFlight)
 
+#### Changed
+- **DELOS version on the start screen:** it stands in the bottom right corner, on the PC and the PlayStation side.
+
 #### Fixed
 - **Remote Input stays connected:** using the device as a controller for the PC in front of you no longer ends after a few seconds, and the screen says what it does.
 - **Statistics and DELOS Geranos:** on iPhone and iPad the statistics no longer lie over the touch controls.
