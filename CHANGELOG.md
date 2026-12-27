@@ -12,6 +12,9 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 ### Android
 
+#### Added
+- **Theme Auto:** DELOS can follow your device's light or dark mode and changes with it at once.
+
 #### Changed
 - **DELOS version on the start screen:** it stands in the bottom right corner, on the PC and the PlayStation side.
 - **XBOX in capitals:** the texts write the name the way it is officially written now.
@@ -21,6 +24,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Statistics and DELOS Geranos:** the statistics no longer lie over the touch controls.
 - **Dual screens:** the game on the second screen changes at once, with a short glide that no longer slows the main screen down.
 - **TV remote and the DELOS keyboard:** the remote now moves on the keyboard, types and closes it.
+- **Streaming time on the home screen:** the texts under a game are no longer cut at the top while you change games.
 
 ### Apple (beta, not yet on TestFlight)
 
