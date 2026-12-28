@@ -13,6 +13,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 ### Android
 
 #### Added
+- **Light PlayStation side:** the PlayStation side follows the light theme too, with a light moving background of its own.
 - **Theme Auto:** DELOS follows your device's light or dark mode and changes with it at once. It is the default now; a theme you have already saved stays.
 
 #### Changed
@@ -31,6 +32,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Added
 - **iPhone Duo in every pose:** the welcome shows what DELOS does closed, open, bent like a book and standing on a table, and the tutorial lets you try each pose. Both halves of the display are always used, no cover lies on the fold, and everything glides to its new place when you bend or open the phone.
+- **Light PlayStation side:** the PlayStation side follows the light theme too, with a light moving background of its own.
 - **Theme Auto:** DELOS follows your device's light or dark mode and changes with it at once. It is the default now; a theme you have already saved stays.
 
 #### Changed
@@ -40,6 +42,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Fixed
 - **Remote Input stays connected:** using the device as a controller for the PC in front of you no longer ends after a few seconds, and the screen says what it does.
 - **Light theme:** the selected row of the side menu is no longer bright yellow, and the letters in the settings search are no longer grey.
+- **Adding a PlayStation on an iPhone:** the title, the consoles found and their states are shown whole.
 - **Statistics and DELOS Geranos:** on iPhone and iPad the statistics no longer lie over the touch controls.
 
 ## [1.7.4] - 2026-12-27
