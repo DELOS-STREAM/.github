@@ -23,6 +23,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Fixed
 - **Video settings your device can really play:** DELOS now tries out what your device can decode and leaves out resolutions and frame rates that do not work. If a saved setting asks for too much, the stream starts in the closest one that works instead of ending with an error.
 - **DELOS starts on phones with a reduced screen resolution:** on some phones, HONOR for example, it closed a few seconds after every start. (by [@KeithKirenai](https://github.com/KeithKirenai), [#339](https://github.com/DELOS-STREAM/DELOS-android/pull/339))
+- **Playing over a VPN:** DELOS finds out how the way to the PC really leads. A PC behind any VPN gets a picture, and a PC at home keeps the full speed while a VPN is on.
 - **Remote Input stays connected:** using the device as a controller for the PC in front of you no longer ends after ten seconds with a video error, and the screen says what it does.
 - **Statistics and DELOS Geranos:** the statistics no longer lie over the touch controls.
 - **Dual screens:** the game on the second screen changes at once, with a short glide that no longer slows the main screen down.
