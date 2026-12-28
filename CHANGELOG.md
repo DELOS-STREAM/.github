@@ -51,6 +51,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **Adding a PlayStation on an iPhone:** the title, the consoles found and their states are shown whole.
 - **Devices and pairing on small iPhones:** titles and names are shown whole, the circles get a little smaller instead.
 - **Statistics and DELOS Geranos:** on iPhone and iPad the statistics no longer lie over the touch controls.
+- **Small covers and pictures:** the covers under Last played, small avatars and logos are smooth instead of jagged, above all on Apple TV.
 
 ## [1.7.4] - 2026-12-27
 _Lower latency everywhere, smooth streams and a steady camera on the Steam Deck, and a library that no longer stutters or waits for a sleeping PC._
