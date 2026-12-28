@@ -21,6 +21,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **XBOX in capitals:** the texts write the name the way it is officially written now.
 
 #### Fixed
+- **DELOS starts on phones with a reduced screen resolution:** on some phones, HONOR for example, it closed a few seconds after every start. (cause found by [@KeithKirenai](https://github.com/KeithKirenai), [#338](https://github.com/DELOS-STREAM/DELOS-android/issues/338))
 - **Remote Input stays connected:** using the device as a controller for the PC in front of you no longer ends after ten seconds with a video error, and the screen says what it does.
 - **Statistics and DELOS Geranos:** the statistics no longer lie over the touch controls.
 - **Dual screens:** the game on the second screen changes at once, with a short glide that no longer slows the main screen down.
