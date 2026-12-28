@@ -39,6 +39,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 
 #### Fixed
 - **Remote Input stays connected:** using the device as a controller for the PC in front of you no longer ends after a few seconds, and the screen says what it does.
+- **Light theme:** the selected row of the side menu is no longer bright yellow, and the letters in the settings search are no longer grey.
 - **Statistics and DELOS Geranos:** on iPhone and iPad the statistics no longer lie over the touch controls.
 
 ## [1.7.4] - 2026-12-27
