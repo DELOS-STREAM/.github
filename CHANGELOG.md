@@ -30,6 +30,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 - **TV remote and the DELOS keyboard:** the remote now moves on the keyboard, types and closes it.
 - **Light theme:** circles, cards and buttons no longer have black lines at their sides.
 - **Small covers and pictures:** the covers under Last played, small avatars and logos are smooth instead of jagged, above all on a TV.
+- **Devices and pairing on small screens:** titles, names and states are shown whole. The circles get smaller first, then the names stand beside them.
 - **Streaming time on the home screen:** the texts under a game are no longer cut at the top while you change games.
 
 ### Apple (beta, not yet on TestFlight)
