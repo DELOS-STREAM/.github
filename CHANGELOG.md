@@ -19,6 +19,7 @@ What is not tested on real hardware, and the devices DELOS is tested with: [Andr
 #### Changed
 - **DELOS version on the start screen:** it stands in the bottom right corner, on the PC and the PlayStation side.
 - **XBOX in capitals:** the texts write the name the way it is officially written now.
+- **Links to a diagnostic log:** the log you send with a problem report opens on the DELOS website.
 
 #### Fixed
 - **Video settings your device can really play:** DELOS now tries out what your device can decode and leaves out resolutions and frame rates that do not work. If a saved setting asks for too much, the stream starts in the closest one that works instead of ending with an error.
