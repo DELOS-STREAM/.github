@@ -45,7 +45,7 @@ DELOS streams games from your PC (built and tested with [Vibepollo](https://gith
 Join the [Discord server](https://discord.gg/XabhKyw4w6) for help, ideas and release news. Found a problem or have an idea? Open an issue in the app's repository. Code contributions are welcome: each repository has its own contributing guide.
 
 <div align="center">
-<sub>DELOS is made by the DELOS team, led by <a href="https://github.com/Meitoncz">@Meitoncz</a> · open source under GPL-3.0 · <a href="https://delos-stream.com">delos-stream.com</a> · <a href="https://delos-stream.com/privacy.html">privacy</a></sub>
+<sub>DELOS is made by the DELOS team, led by <a href="https://github.com/Meitoncz">Meiton</a> · open source under GPL-3.0 · <a href="https://delos-stream.com">delos-stream.com</a> · <a href="https://delos-stream.com/privacy.html">privacy</a></sub>
 <br>
 <sub>Unofficial: DELOS is not affiliated with or endorsed by Sony Interactive Entertainment or Microsoft. PlayStation, XBOX and Game Pass are trademarks of their owners.</sub>
 </div>
